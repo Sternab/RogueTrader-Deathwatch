@@ -130,7 +130,6 @@
     "ActionPointCost": 0,
     "AbilityParamsSource": "None",
     "PsychicPower": "Minor",
-    "VeilThicknessPointsToAdd": 1,
     "ParamsSkill": "SkillAthletics",
     "CooldownRounds": 0,
     "CanTargetPoint": false,

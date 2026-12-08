@@ -12,7 +12,10 @@ using UnityEngine;
 
 namespace DeathwatchMod
 {
-    // DESTROYED-COVER NAV REFRESH (general engine bugfix, tester report 2026-07-05, traced in full).
+    // LEGACY DESTROYED-COVER NAV REFRESH. The 1.7 engine waits for StagesSwitched before applying
+    // its navmesh modifier and refreshes the movement overlay through OnGraphsUpdated. Prepare skips
+    // this patch when all three native fix hooks are present, avoiding a second graph scan/flush.
+    // Older engines still need the workaround described below.
     // When a destructible (cover/barricade) is destroyed mid-combat, its cells stay unwalkable for the rest
     // of the turn or longer. Root cause is a stale-rasterization RACE, not a turn-deferred design:
     //   1. At HP 0, DestructibleEntityView.ChangeStage toggles the stage's GridNavmeshModifier and the
@@ -41,6 +44,18 @@ namespace DeathwatchMod
         private static readonly MethodInfo s_UpdateMovableArea =
             AccessTools.Method(typeof(UnitMovableAreaController), "UpdateMovableArea");
         private static bool s_loggedOnce;
+
+        [HarmonyPrepare]
+        private static bool Prepare()
+        {
+            bool nativeRefresh = typeof(DestructionStagesViewManager).GetEvent("StagesSwitched") != null
+                && AccessTools.DeclaredMethod(typeof(DestructibleEntityView), "HandleStagesSwitched") != null
+                && AccessTools.DeclaredMethod(typeof(UnitMovableAreaController), "OnGraphsUpdated") != null;
+            DeathwatchModMain.Log(nativeRefresh
+                ? "[CoverNav] Native cover navigation detected; legacy patch skipped."
+                : "[CoverNav] Using the legacy destroyed-cover navigation fix.");
+            return !nativeRefresh;
+        }
 
         [HarmonyPostfix]
         private static void Postfix(DestructibleEntityView __instance, DestructionStage stage, bool onLoad)

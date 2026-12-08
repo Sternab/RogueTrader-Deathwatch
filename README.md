@@ -21,8 +21,22 @@ in the base campaign.
   (Simplified), Japanese and Turkish, with terminology matched to the game's official localization.
 - Sensible in the world: the marine is Large in combat but fits corridors, ladders and the command
   throne out of combat; story beats that strip your gear hand an Astartes proper wargear back.
-- Also ships one general engine fix that benefits any party: cells of a destroyed destructible
-  (cover, barricades) free up for movement immediately instead of staying blocked.
+- On older engines, includes a destroyed-cover navigation workaround. It automatically steps aside
+  when the engine provides the native destruction/graph-refresh fixes, as in game version 1.7.
+
+## Version 1.1.4 - Rogue Trader 1.7 compatibility
+
+Updated and tested against public Steam game version 1.7.0.2260 (build 27227578).
+The legacy destroyed-cover workaround steps aside for the engine's native fix, and Marine
+armour no longer produces missing clothing-palette errors. Obsolete veil-thickness fields
+were removed from three non-psychic abilities. This update retains the existing asset bundles.
+
+Compilation and static patch/reference checks pass. Isolated Deathwatch/MicroPatches testing
+covered initialization, all 160 authored blueprints, Marine and human appearance controls,
+Chapter changes, head/hair choices, campaign entry and entering the opening servitor fight.
+Broader combat, special Zealot animations, Marine augments and old-save loading remain unverified.
+The Infinite Museion ownership requirement is unchanged; Processional of the Damned is not a new
+requirement for existing Deathwatch characters.
 
 ## Requirements
 
@@ -63,6 +77,11 @@ Rogue Trader mod pages point you at, and it handles installation and updates for
 
 ## Known issues and things that are BY DESIGN
 
+- **Intermittent missing tooltip body text has been reported.** Only glossary links remained visible
+  in one session. Follow-up tests, including combat and returning to character creation, did not
+  reproduce it. If it happens, [report the issue](https://github.com/Sternab/RogueTrader-Deathwatch/issues)
+  with a screenshot, mod list, steps immediately before it happened, and `GameLogFull.txt` and
+  `Player.log` from that session before relaunching. The cause is still unresolved.
 - **This mod is not balanced, and does not try to be.** You are an Astartes in a campaign written
   for baseline humans; encounters will often be easy. Play it for the fantasy, not the challenge.
 - **NPCs and the story do not react to you being a Space Marine.** Dialogue, cutscenes and quests
@@ -75,6 +94,10 @@ Rogue Trader mod pages point you at, and it handles installation and updates for
   cutscene interactions, and similar human-skeleton moments.
 - **The Blade Dancer archetype has broken animations on a marine.** Its moveset was made for the
   human skeleton. It is deliberately left selectable for the curious - pick it at your own risk.
+- **Zealot is available through the game's normal career selection when its requirements are met.**
+  Its throwing and special melee animations have not been verified on the marine skeleton.
+- **Grenade launchers retain the game's Space Marine equipment restriction.** This version does not
+  add a launcher animation or equipment override.
 - **Human capes equip but render invisible on a marine** (their visuals only exist for human
   bodies). The marine-fit capes - including the Deathwatch Cape - display normally.
 - **Capes can clip through the pauldrons and backpack.** This matches how the game's own Deathwatch

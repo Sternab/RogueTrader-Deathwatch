@@ -123,6 +123,7 @@ namespace DeathwatchMod
             try
             {
                 harmony.PatchAll(Assembly.GetExecutingAssembly());
+                Log("[Init] Harmony installed on " + harmony.GetPatchedMethods().Count() + " target methods.");
             }
             catch (Exception e)
             {

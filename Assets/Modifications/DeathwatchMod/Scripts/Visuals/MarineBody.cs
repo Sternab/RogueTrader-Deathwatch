@@ -7,12 +7,28 @@ using Kingmaker.Blueprints.Base;                  // Gender
 using Kingmaker.UnitLogic.Levelup.Selections.Doll;// DollState
 using Kingmaker.Visual.CharacterSystem;           // Character, EquipmentEntity, KingmakerEquipmentEntity, BodyPartType
 using Kingmaker.ResourceLinks;                     // EquipmentEntityLink
+using Kingmaker.UI.MVVM.VM.CharGen;                 // CharGenUtility
+using UnityEngine;                                 // Texture2D
 
 namespace DeathwatchMod
 {
     // Per-chapter body visuals + the marine-bare / male-only / helmet-toggle body patches.
     internal static class MarineBody
     {
+        private static readonly List<Texture2D> s_emptyOutfitRamps = new List<Texture2D>();
+
+        // Marine armour can have fixed textures with no selectable colour profile. Use the
+        // engine's optional-profile lookup, which also preserves any supported colour ramps.
+        // The strict outfit lookup assumes human clothing and reports our armour as an error.
+        internal static bool GetOutfitRampsPrefix(DollState doll, bool secondary, ref List<Texture2D> result)
+        {
+            if (doll == null || !DeathwatchModMain.IsMarinePreset(doll.RacePreset)) return true;
+            RampColorPreset colorPreset;
+            var profile = CharGenUtility.GetClothesColorsProfile(doll.Clothes, out colorPreset, secondary);
+            result = (profile != null ? profile.Ramps : null) ?? s_emptyOutfitRamps;
+            return false;
+        }
+
         // Per-chapter pauldron OVERLAY for the CHARGEN PREVIEW doll. The chapter-feature AddKingmakerEquipmentEntity
         // delivers the pauldron EE in-game, but no-ops for the preview (the preview unit has no spawned View, so
         // AddKingmakerEquipmentEntity.TryGetCharacter bails). So mirror it here: drop any chapter pauldron EE already
@@ -32,6 +48,26 @@ namespace DeathwatchMod
                 DeathwatchModMain.LogDebug("[Pauldron] preview pauldron EE -> " + (cv.PauldronEEGuid ?? "none(base)") + ".");
             }
             catch (Exception e) { DeathwatchModMain.LogError("[Pauldron][ERR] ApplyMarinePauldron", e); }
+        }
+    }
+
+    [HarmonyPatch(typeof(DollState), nameof(DollState.GetOutfitRampsPrimary))]
+    internal static class DollState_GetOutfitRampsPrimary_Marine_Patch
+    {
+        [HarmonyPrefix]
+        private static bool Prefix(DollState __instance, ref List<Texture2D> __result)
+        {
+            return MarineBody.GetOutfitRampsPrefix(__instance, false, ref __result);
+        }
+    }
+
+    [HarmonyPatch(typeof(DollState), nameof(DollState.GetOutfitRampsSecondary))]
+    internal static class DollState_GetOutfitRampsSecondary_Marine_Patch
+    {
+        [HarmonyPrefix]
+        private static bool Prefix(DollState __instance, ref List<Texture2D> __result)
+        {
+            return MarineBody.GetOutfitRampsPrefix(__instance, true, ref __result);
         }
     }
 
