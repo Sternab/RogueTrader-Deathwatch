@@ -1,0 +1,206 @@
+{
+  "AssetId": "9b242263aa6955fda1fd8837a923d6ac",
+  "Data": {
+    "$type": "9ed5cf7385012e747b3d2e8f9d1ac6b8, BlueprintItemShield",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "65221a9a6133bd0408b019b86642d97e, AddFactToEquipmentWielder",
+        "name": "$AddFactToEquipmentWielder$44ceab54-e8cf-47f4-920f-b79429d169c4",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Fact": "!bp_442c6212b43347fb80c511b7415d1a59"
+      },
+      {
+        "$type": "65221a9a6133bd0408b019b86642d97e, AddFactToEquipmentWielder",
+        "name": "$AddFactToEquipmentWielder$797ae565-27e0-4b26-8bc5-fdb2a3eaf579",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Fact": "!bp_cb03f38b84eb46abbc3d4ca67eb4c1fb"
+      },
+      {
+        "$type": "ee483046b4df4eda8e96cd762bbdf594, ReapplyFactsFromItem",
+        "name": "$ReapplyFactsFromItem$78af3e88-3132-438d-80ac-38a1e73266a6",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Comment": "",
+        "Version": 0
+      },
+      {
+        "$type": "d7b23547716f4a949471625ff6c66fb2, EquipmentRestrictionHasFacts",
+        "name": "$DWTerminator$6206ed685c355f3cb3380ec660b9bab5",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Facts": [
+          "!bp_8678df18a10659a591064dae11a1b86a"
+        ],
+        "m_Inverted": false,
+        "All": true
+      }
+    ],
+    "Comment": "Deathwatch - Terminator Honours",
+    "m_DisplayName": {
+      "m_Key": "dw-terminator-DW_TerminatorStormShield-m_DisplayName",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "dw-terminator-DW_TerminatorStormShield-m_Description",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "6ed40f13857b13943beb0e1f5bc09c39",
+      "fileid": 21300000
+    },
+    "m_FlavorText": {
+      "m_Key": "dw-terminator-DW_TerminatorStormShield-m_FlavorText",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedDescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NotStackable": false,
+    "m_Weight": 0.0,
+    "m_Origin": "Armours",
+    "m_Rarity": "Common",
+    "m_Tag": "None",
+    "m_IsNotable": false,
+    "m_ProfitFactorCost": 0.0,
+    "m_CargoVolumePercent": 15,
+    "m_InventoryPutSound": "UI_INV_PowerArmour_Put_Play",
+    "m_InventoryTakeSound": "UI_INV_PowerArmour_Take_Play",
+    "ToCargoAutomatically": false,
+    "ItemLevel": 36,
+    "SpendCharges": false,
+    "Charges": 1,
+    "RestoreChargesAfterCombat": false,
+    "IsNonRemovable": false,
+    "IsUnlootable": false,
+    "m_EquipmentEntity": null,
+    "m_EquipmentEntityAlternatives": [],
+    "m_ForcedRampColorPresetIndex": -1,
+    "m_VisualParameters": {
+      "m_WeaponAnimationStyle": "Shield",
+      "m_SpecialAnimation": "None",
+      "m_BurstAnimationDelay": 0.0,
+      "m_WeaponModel": {
+        "guid": "03f5b8e8981eb2444918d271e1ecf43f",
+        "fileid": 3206943657695844805
+      },
+      "m_WeaponBeltModelOverride": null,
+      "m_WeaponSheathModelOverride": null,
+      "m_SoundSize": "None",
+      "m_SoundType": "None",
+      "m_SoundSizeSwitch": {
+        "Value": "",
+        "Group": ""
+      },
+      "m_SoundTypeSwitch": {
+        "Value": "Shield",
+        "Group": "ProjectileType"
+      },
+      "m_MuffledTypeSwitch": {
+        "Value": "Straight",
+        "Group": "HitMainMuffle"
+      },
+      "m_MissSoundType": "None",
+      "m_EquipSound": "Foley_WP_M_Shield_Equip_Play",
+      "m_UnequipSound": "Foley_WP_M_Shield_Remove_Play",
+      "m_OutOfAmmoSound": "",
+      "m_InventoryEquipSound": "UI_INV_PowerArmour_Equip_Play",
+      "m_InventoryPutSound": "UI_INV_PowerArmour_Put_Play",
+      "m_InventoryTakeSound": "UI_INV_PowerArmour_Take_Play"
+    },
+    "AbilityContainer": {
+      "Ability1": {
+        "Type": "SingleShot",
+        "Mode": "Default",
+        "m_Ability": "!bp_1c5f4edca9f64fe0911bc946e0b4ea4a",
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 1
+      },
+      "Ability2": {
+        "Type": "Custom",
+        "Mode": "Default",
+        "m_Ability": "!bp_f6a60b4556214528b0ce295c4f69306e",
+        "m_FXSettings": "!bp_e7acbb04cada484ea19890b89863d2ff",
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 1
+      },
+      "Ability3": {
+        "Type": "None",
+        "Mode": "Default",
+        "m_Ability": "!bp_22fb38fc07f948d383774862347e5cfe",
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 0
+      },
+      "Ability4": {
+        "Type": "None",
+        "Mode": "Default",
+        "m_Ability": null,
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 0
+      },
+      "Ability5": {
+        "Type": "None",
+        "Mode": "Default",
+        "m_Ability": null,
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 0
+      }
+    },
+    "m_Category": "None",
+    "m_BlockChance": 35,
+    "m_WeaponComponent": "!bp_c26c1a7993ee4461be423cc96f885810",
+    "m_EnableScatterAutoBlockAfterFirstBlock": true,
+    "m_Enchantments": []
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

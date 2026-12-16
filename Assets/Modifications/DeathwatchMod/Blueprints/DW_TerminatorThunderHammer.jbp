@@ -1,0 +1,231 @@
+{
+  "AssetId": "dc6d2d042a655e269d5152b31cdfdd02",
+  "Data": {
+    "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "ee483046b4df4eda8e96cd762bbdf594, ReapplyFactsFromItem",
+        "name": "$ReapplyFactsFromItem$92e9f1f5-526c-412e-b5fe-5f4f975e6c08",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Comment": "",
+        "Version": 0
+      },
+      {
+        "$type": "d7b23547716f4a949471625ff6c66fb2, EquipmentRestrictionHasFacts",
+        "name": "$DWTerminator$6206ed685c355f3cb3380ec660b9bab5",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Facts": [
+          "!bp_8678df18a10659a591064dae11a1b86a"
+        ],
+        "m_Inverted": false,
+        "All": true
+      }
+    ],
+    "Comment": "Deathwatch - Terminator Honours",
+    "m_DisplayName": {
+      "m_Key": "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "dw-terminator-DW_TerminatorThunderHammer-m_Description",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "6cb1a2f888ef70242a9a9cb750654efe",
+      "fileid": 21300000
+    },
+    "m_FlavorText": {
+      "m_Key": "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedDescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NotStackable": false,
+    "m_Weight": 0.0,
+    "m_Origin": "MeleeWeaponry",
+    "m_Rarity": "Common",
+    "m_Tag": "None",
+    "m_IsNotable": false,
+    "m_ProfitFactorCost": 0.0,
+    "m_CargoVolumePercent": 10,
+    "m_InventoryPutSound": "UI_INV_Power_Put_Play",
+    "m_InventoryTakeSound": "UI_INV_Power_Take_Play",
+    "ToCargoAutomatically": false,
+    "ItemLevel": 36,
+    "SpendCharges": false,
+    "Charges": 1,
+    "RestoreChargesAfterCombat": false,
+    "IsNonRemovable": false,
+    "IsUnlootable": false,
+    "m_EquipmentEntity": null,
+    "m_EquipmentEntityAlternatives": [],
+    "m_ForcedRampColorPresetIndex": -1,
+    "m_VisualParameters": {
+      "m_WeaponAnimationStyle": "TwoHandedHammer",
+      "m_SpecialAnimation": "None",
+      "m_BurstAnimationDelay": 0.0,
+      "m_WeaponModel": {
+        "guid": "47a23b7885363854db3818de24c1a750",
+        "fileid": 1417891516738489221
+      },
+      "m_WeaponBeltModelOverride": null,
+      "m_WeaponSheathModelOverride": null,
+      "m_SoundSize": "None",
+      "m_SoundType": "None",
+      "m_SoundSizeSwitch": {
+        "Value": "Large",
+        "Group": "WeaponSize"
+      },
+      "m_SoundTypeSwitch": {
+        "Value": "Sharp",
+        "Group": "ProjectileType"
+      },
+      "m_MuffledTypeSwitch": {
+        "Value": "",
+        "Group": ""
+      },
+      "m_MissSoundType": "None",
+      "m_EquipSound": "Foley_WP_M_Sword_Equip_Play",
+      "m_UnequipSound": "Foley_WP_M_Sword_Remove_Play",
+      "m_OutOfAmmoSound": "",
+      "m_InventoryEquipSound": "UI_INV_Power_Equip_Play",
+      "m_InventoryPutSound": "UI_INV_Power_Put_Play",
+      "m_InventoryTakeSound": "UI_INV_Power_Take_Play"
+    },
+    "m_OnHitActions": null,
+    "AbilityContainer": {
+      "Ability1": {
+        "Type": "SingleShot",
+        "Mode": "Default",
+        "m_Ability": "!bp_a39a31f8f11445cba7e420dce565babc",
+        "m_FXSettings": "!bp_6256056e200842b2af3a637fb37d6331",
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 1
+      },
+      "Ability2": {
+        "Type": "AOE",
+        "Mode": "Default",
+        "m_Ability": "!bp_e986d8ac76f74d96852bfd34d71c211d",
+        "m_FXSettings": "!bp_850188dd808741928ba92e6e3b3c5285",
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 2
+      },
+      "Ability3": {
+        "Type": "SingleShot",
+        "Mode": "Default",
+        "m_Ability": "!bp_bd5f109c46684a09b07fb13743d2a6d7",
+        "m_FXSettings": "!bp_6256056e200842b2af3a637fb37d6331",
+        "OnHitOverrideType": "Add",
+        "m_OnHitActions": "!bp_1b19d696bfb0417a9ba9b93b85474b76",
+        "AP": 2
+      },
+      "Ability4": {
+        "Type": "None",
+        "Mode": "Default",
+        "m_Ability": null,
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 0
+      },
+      "Ability5": {
+        "Type": "None",
+        "Mode": "Default",
+        "m_Ability": null,
+        "m_FXSettings": null,
+        "OnHitOverrideType": "None",
+        "m_OnHitActions": null,
+        "AP": 0
+      }
+    },
+    "m_AttackOfOpportunityAbility": "!bp_a39a31f8f11445cba7e420dce565babc",
+    "m_AttackOfOpportunityAbilityFXSettings": "!bp_6256056e200842b2af3a637fb37d6331",
+    "Category": "Melee",
+    "Family": "Power",
+    "Classification": "MaulOrHammer",
+    "m_HoldingType": "OneHanded",
+    "m_Range": "Melee",
+    "m_Heaviness": "NotHeavy",
+    "CanBeUsedInGame": true,
+    "m_TypeNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DefaultNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": {
+        "assetguid": "b972b92b805371e42ad7fcc3f938f911",
+        "stringkey": "cb66fdfc-8f8a-442d-a413-ada924ef07c1"
+      }
+    },
+    "IsTwoHanded": false,
+    "WarhammerDamage": 45,
+    "WarhammerMaxDamage": 65,
+    "WarhammerPenetration": 40,
+    "DodgePenetration": 0,
+    "AdditionalHitChance": 0,
+    "WarhammerRecoil": 0,
+    "WarhammerMaxDistance": 1,
+    "WarhammerMaxAmmo": -1,
+    "RateOfFire": 0,
+    "m_Enchantments": [
+      "!bp_800d7bc0c93b46cea5716353cea78748"
+    ],
+    "m_DamageType": {
+      "Type": "Shock"
+    },
+    "m_IsNatural": false,
+    "m_DamageStatBonusFactor": "Two"
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

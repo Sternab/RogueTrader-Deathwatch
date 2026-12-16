@@ -1,0 +1,139 @@
+{
+  "AssetId": "978f93bb5787502dbd4e0b0c1a91c286",
+  "Data": {
+    "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "65221a9a6133bd0408b019b86642d97e, AddFactToEquipmentWielder",
+        "name": "$AddFactToEquipmentWielder$0d1a4e6b-9c2f-4b7e-8a53-1f6e2d9c0a11",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Fact": "!bp_a577bfd8d57d41378a8426f4676696f0"
+      },
+      {
+        "$type": "d7b23547716f4a949471625ff6c66fb2, EquipmentRestrictionHasFacts",
+        "name": "$DWTerminator$6206ed685c355f3cb3380ec660b9bab5",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Facts": [
+          "!bp_8678df18a10659a591064dae11a1b86a"
+        ],
+        "m_Inverted": false,
+        "All": true
+      },
+      {
+        "$type": "65221a9a6133bd0408b019b86642d97e, AddFactToEquipmentWielder",
+        "name": "$DWTerminator$47b5ad671ae955eaa0f8138540d651a8",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Fact": "!bp_4400de01c0d95df2b907865d20df4245"
+      },
+      {
+        "$type": "65221a9a6133bd0408b019b86642d97e, AddFactToEquipmentWielder",
+        "name": "$DWTerminator$6ca876c15626553cbe0017701838c289",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Fact": "!bp_04f52463c0525e189a9596db4eb3c13d"
+      }
+    ],
+    "Author": "Unknown",
+    "Comment": "Deathwatch - Terminator Honours",
+    "m_DisplayName": {
+      "m_Key": "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "4567a92d350c471c87b7c7bbee7e5df9",
+      "fileid": 21300000
+    },
+    "m_FlavorText": {
+      "m_Key": "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedDescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NotStackable": false,
+    "m_Weight": 0.0,
+    "m_Origin": "Armours",
+    "m_Rarity": "Pattern",
+    "m_Tag": "None",
+    "m_IsNotable": false,
+    "m_ProfitFactorCost": 0.0,
+    "m_CargoVolumePercent": 20,
+    "m_InventoryPutSound": "UI_INV_PowerArmour_Put_Play",
+    "m_InventoryTakeSound": "UI_INV_PowerArmour_Take_Play",
+    "ToCargoAutomatically": false,
+    "ItemLevel": 36,
+    "SpendCharges": false,
+    "Charges": 1,
+    "RestoreChargesAfterCombat": false,
+    "IsNonRemovable": false,
+    "IsUnlootable": false,
+    "m_EquipmentEntity": null,
+    "m_EquipmentEntityAlternatives": [],
+    "m_ForcedRampColorPresetIndex": 0,
+    "m_Type": "!bp_befc6d221bed4b019245ff828822c3eb",
+    "m_OverrideDamageAbsorption": true,
+    "m_DamageAbsorption": 80,
+    "m_OverrideDamageDeflection": true,
+    "m_DamageDeflection": 8,
+    "m_VisualParameters": {
+      "m_SoundSwitch": {
+        "Value": "Metal",
+        "Group": "BodyType"
+      },
+      "m_InventoryEquipSound": "UI_INV_PowerArmour_Equip_Play",
+      "m_InventoryPutSound": "UI_INV_PowerArmour_Put_Play",
+      "m_InventoryTakeSound": "UI_INV_PowerArmour_Take_Play",
+      "m_AnimationFoleySound": "ArmorPowerMediumMovement",
+      "m_OverrideMissEffect": null
+    },
+    "m_Enchantments": []
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

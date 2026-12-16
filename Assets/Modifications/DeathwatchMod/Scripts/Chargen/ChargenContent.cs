@@ -168,4 +168,44 @@ namespace DeathwatchMod
     // for the Ulfar preview -- retired same-day it shipped: the silence was bus routing, not distance, so the
     // fix moved into the bank itself (the Play_DW_Ulfar_Preview demo event in DX_Ask_DWMarine.bnk; see
     // EnsureUlfarPreviewSound above).)
+    // Character creation builds a new view. A mid-campaign appearance edit can
+    // reuse one whose bark manager still owns the previous voice's sound bank.
+    [HarmonyPatch(typeof(Kingmaker.UnitLogic.Parts.PartUnitAsks), "SetCustom")]
+    internal static class TerminatorVoice
+    {
+        internal const string Id = "0163dbc106ef5dce84f280ee63db6180";
+        static void Prefix(Kingmaker.UnitLogic.Parts.PartUnitAsks __instance, out BlueprintUnitAsksList __state)
+        {
+            __state = __instance.CustomAsks;
+        }
+        static void Postfix(Kingmaker.UnitLogic.Parts.PartUnitAsks __instance, BlueprintUnitAsksList __state)
+        {
+            var next = __instance.CustomAsks;
+            if (next == __state || (__state?.AssetGuid != Id && next?.AssetGuid != Id) || __instance.OverrideAsks != null) return;
+            try
+            {
+                if (__instance.Owner is Kingmaker.EntitySystem.Entities.BaseUnitEntity actor &&
+                    actor.View != null && actor.View.Asks != null && ReferenceEquals(actor.View.EntityData, actor))
+                    actor.View.UpdateAsks();
+            }
+            catch (Exception error) { DeathwatchModMain.LogError("[Voices] Character voice refresh", error); }
+        }
+        // Use the game's voice scheduler for priority, interruptions and volume.
+        // Don't send a teleport order for a different voice, or on arrival.
+        internal static void OnDeparture(Kingmaker.EntitySystem.Entities.BaseUnitEntity actor)
+        {
+            if (actor.Asks?.List?.AssetGuid != Id) return;
+            var manager = actor.View?.Asks;
+            if (manager == null) return;
+            var call = new UnitAsksComponent.Bark
+            {
+                Chance = 1f,
+                Entries = new[] {
+                    new UnitAsksComponent.BarkEntry { AkEvent="dw_terminator_9034037a", RandomWeight=1f },
+                    new UnitAsksComponent.BarkEntry { AkEvent="dw_terminator_9034037b", RandomWeight=1f }
+                }
+            };
+            manager.Schedule(new BarkWrapper(call,manager), false, null);
+        }
+    }
 }

@@ -1,0 +1,33 @@
+{
+  "AssetId": "265e38a5ab1751a4b403936c8c853789",
+  "Meta": {
+    "ShadowDeleted": false
+  },
+  "Data": {
+    "$type": "bb62eb389c744c4490b1146890d7e2e4, BlueprintAbilityFXSettings",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [],
+    "Comment": "",
+    "m_VisualFXSettings": null,
+    "m_SoundFXSettings": "!bp_e9ebb03453aa46b6a67a61054072e941",
+    "m_ActionLink": {
+      "AssetId": ""
+    },
+    "m_OffHandActionLink": {
+      "AssetId": ""
+    },
+    "m_CornerActionLink": {
+      "AssetId": ""
+    },
+    "m_OffHandCornerActionLink": {
+      "AssetId": ""
+    },
+    "m_ShouldOffsetTargetRelativePosition": false,
+    "m_OffsetTargetPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  }
+}

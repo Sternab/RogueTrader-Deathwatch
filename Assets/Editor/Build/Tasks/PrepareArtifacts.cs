@@ -17,7 +17,7 @@ namespace OwlcatModification.Editor.Build.Tasks
 #pragma warning restore 649
 		
 		public int Version
-			=> 1;
+			=> 2;
 		
 		public ReturnCode Run()
 		{
@@ -48,7 +48,7 @@ namespace OwlcatModification.Editor.Build.Tasks
 				intermediateLocalizationFolderPath, targetLocalizationFolderPath);
 
 			#region Deathwatch
-			// Deathwatch: ship the two DW voice sound banks with the mod. Copy <mod source>\Audio\*.bnk straight
+			// Deathwatch: ship the DW voice sound banks with the mod. Copy <mod source>\Audio\*.bnk straight
 			// into the built mod's Audio\ folder so DeathwatchModMain.RegisterVoiceBankPath's direct (called from Initialize, no Harmony patch)
 			// AkSoundEngine.AddBasePath(Modification.Path\Audio) resolves them. Copied from SOURCE (not an
 			// intermediate output) because .bnk are inert binaries needing no build processing; the helper no-ops
@@ -57,6 +57,19 @@ namespace OwlcatModification.Editor.Build.Tasks
 				Path.Combine(m_ModificationParameters.SourcePath, "Audio"),
 				Path.Combine(targetFolderPath, "Audio"),
 				SearchOption.AllDirectories, i => i.EndsWith(".bnk"));
+
+			// Keep the rig outside Unity's import pipeline. The game opens this
+			// prebuilt bundle directly, alongside its manifests and equipment icons.
+			var runtimeRoot = Path.Combine(m_ModificationParameters.SourcePath, "RuntimeAssets~", "TerminatorPrototype");
+			if (File.Exists(Path.Combine(m_ModificationParameters.SourcePath, "Deathwatch.asset")))
+			{
+				var rig = new FileInfo(Path.Combine(runtimeRoot, "terminator-native.bundle"));
+				if (!rig.Exists || rig.Length < 1024)
+					throw new InvalidDataException("Deathwatch needs the full Terminator bundle. Run git lfs pull in the source checkout and copy RuntimeAssets~ into the template.");
+				BuilderUtils.CopyFilesWithFoldersStructure(
+					runtimeRoot, Path.Combine(targetFolderPath, "TerminatorPrototype"),
+					SearchOption.AllDirectories, i => i.EndsWith(".bundle") || i.EndsWith(".json") || i.EndsWith(".png"));
+			}
 			#endregion
 
 			File.Copy(

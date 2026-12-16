@@ -1,0 +1,1180 @@
+{
+  "AssetId": "0163dbc106ef5dce84f280ee63db6180",
+  "Data": {
+    "$type": "74167fee930157a49b88d49d1689ee9a, BlueprintUnitAsksList",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "95968ed93cfb4dc45b8141526f932ba4, UnitAsksComponent",
+        "name": "$UnitAsksComponent$638b1317-a69b-5227-9df5-fae83bf669c7",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "SoundBanks": [
+          "DX_Ask_DWTerminator"
+        ],
+        "PreviewSound": "dw_terminator_9034053a",
+        "Aggro": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034040a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034040b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034031a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034031b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034032a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034032b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034033a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034033b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034034a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034034b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034049a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034049b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034046a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034046b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": true,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "Pain": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034057a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034057b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 18.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.16,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 0,
+          "Priority": 10
+        },
+        "Death": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "Unconscious": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 0,
+          "Priority": 4
+        },
+        "LowHealth": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034054a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034054b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 10.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 0,
+          "Priority": 8
+        },
+        "CriticalHit": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034048a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034048b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 18.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.7,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 1,
+          "Priority": 2
+        },
+        "Order": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034041a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034041b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034036a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034036b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034044a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034044b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.7,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 1,
+          "Priority": 3
+        },
+        "Selected": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034042a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034042b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034053a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034053b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034050a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034050b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034051a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034051b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034052a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034052b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034059a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034059b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": true,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "CantDo": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "CheckSuccess": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "CheckFail": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "Discovery": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "OrderMove": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034035a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034035b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034043a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034043b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034044a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034044b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 10.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.4,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "OrderMoveExploration": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034041a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034041b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034035a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034035b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034038a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034038b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 30.0,
+          "OverrideCooldownOnGamepad": true,
+          "CooldownGamepad": 60.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.3,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": true,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "MomentumAction": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034031a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034031b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034032a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034032b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034036a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034036b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "EnemyDeath": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.7,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 1,
+          "Priority": 1
+        },
+        "PartyMemberUnconscious": {
+          "Entries": [],
+          "Cooldown": 5.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 0,
+          "Priority": 2
+        },
+        "PsychicPhenomena": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034055a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034055b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 18.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "PerilsOfTheWarp": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034056a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034056b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 18.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "HealingAlly": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "BeingHealed": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "EnemyMassDeath": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034059a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034059b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 18.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": true,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 1,
+          "Priority": 0
+        },
+        "ThrowingGrenade": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "FriendlyFire": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": true,
+          "PrioritizationGroup": 0,
+          "Priority": 6
+        },
+        "UsingCombatDrug": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "AggroQuestionHuman": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": true,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.3,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "AggroQuestionXenos": {
+          "Entries": [
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034047a",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            },
+            {
+              "Text": null,
+              "AkEvent": "dw_terminator_9034047b",
+              "RandomWeight": 1.0,
+              "ExcludeTime": 2,
+              "m_RequiredFlags": [],
+              "m_ExcludedFlags": []
+            }
+          ],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": true,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.3,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "AggroQuestionChaos": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": true,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 0.3,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "AggroRaceAnswer": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "OutOfAmmo": {
+          "Entries": [],
+          "Cooldown": 0.0,
+          "OverrideCooldownOnGamepad": false,
+          "CooldownGamepad": 0.0,
+          "InterruptOthers": false,
+          "DelayMin": 0.0,
+          "DelayMax": 0.0,
+          "Chance": 1.0,
+          "ShowOnScreen": false,
+          "DoNotPlayWhileAlone": false,
+          "EnablePrioritization": false,
+          "PrioritizationGroup": 0,
+          "Priority": 0
+        },
+        "PartyMemberUnconsciousPersonalized": [],
+        "AnimationBarks": [],
+        "SpaceCombatBarks": {
+          "StartCombatReactionSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "WinCombatReactionSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "MoveOrderSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 0.7,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "FireMacroCannonsSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "LanceFireSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "LaunchTorpedosSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "ShieldSectionIsDownSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "EnemyShieldSectionIsDownSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "LowHealthSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "EnemyDeathSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          },
+          "LowShieldSpaceCombat": {
+            "Entries": [],
+            "Cooldown": 0.0,
+            "OverrideCooldownOnGamepad": false,
+            "CooldownGamepad": 0.0,
+            "InterruptOthers": false,
+            "DelayMin": 0.0,
+            "DelayMax": 0.0,
+            "Chance": 1.0,
+            "ShowOnScreen": false,
+            "DoNotPlayWhileAlone": false,
+            "EnablePrioritization": false,
+            "PrioritizationGroup": 0,
+            "Priority": 0
+          }
+        }
+      }
+    ],
+    "Author": "Unknown",
+    "Comment": "Terminator",
+    "DisplayName": {
+      "m_Key": "de2536e6-f093-5484-98da-a4e50fc7df61",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    }
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

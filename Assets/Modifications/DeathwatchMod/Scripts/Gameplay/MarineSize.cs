@@ -50,6 +50,15 @@ namespace DeathwatchMod
             try
             {
                 var owner = __instance != null ? __instance.Owner : null;
+                if (__instance?.VisibleItem is Kingmaker.Items.ItemEntityShield)
+                {
+                    if (MarineShield.Regular(owner) && owner.View != null)
+                    {
+                        float native = owner.View.GetSizeScale();
+                        if (__result <= native + 0.001f) __result = native * MarineShield.Scale;
+                    }
+                    return;
+                }
                 if (!DeathwatchModMain.IsMarineUnit(owner)) return;   // marine only
                 if (owner.View == null) return;                       // viewless unit (not spawned yet)
                 // NB: UnitViewHandSlotData.VisibleItemBlueprint getter is PRIVATE in the referenced Code.dll (and

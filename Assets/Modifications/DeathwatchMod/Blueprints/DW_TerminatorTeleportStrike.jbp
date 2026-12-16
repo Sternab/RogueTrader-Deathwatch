@@ -1,0 +1,128 @@
+{
+  "AssetId": "04f52463c0525e189a9596db4eb3c13d",
+  "Data": {
+    "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "8de79e536f4d4955ada731479ecfa196, AbilityLandCombatTeleport",
+        "name": "$DWTerminator$ae0ac4b2f231561188ee67af3fb4997b",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "TeleportationType": "MoveSelf",
+        "Range": 12,
+        "MoveToSelectedTarget": true,
+        "UseLos": true,
+        "RandomDestination": false,
+        "Escape": false,
+        "EnemyPriorityConditions": [],
+        "PortalBone": "",
+        "ActionsOnCasterAfter": {
+          "Actions": []
+        },
+        "ActionsOnTeleportedEntityAfter": {
+          "Actions": []
+        },
+        "ActionsOnDestinationTargetAfter": {
+          "Actions": []
+        }
+      },
+      {
+        "$type": "df9b68897c9844fcbd4540814e596952, AbilityTargetEmptyCell",
+        "name": "$DWTerminator$86b6df416ae2525d946944e9ea172466",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": []
+      },
+      {
+        "$type": "9e5d6fea90c0cb9418a322c839a11cf8, WarhammerCooldown",
+        "name": "$DWTerminator$e2cbb806bdfc555fba718dcee2cd88b7",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "UntilEndOfCombat": true,
+        "CooldownInRounds": 0
+      }
+    ],
+    "Comment": "Deathwatch - Terminator Honours",
+    "m_DisplayName": {
+      "m_Key": "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "dw-terminator-DW_TerminatorTeleportStrike-m_Description",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "d10cb5fd239968d41b47421f968cb242",
+      "fileid": 21300000
+    },
+    "m_AllowNonContextActions": false,
+    "Type": "Spell",
+    "Range": "Custom",
+    "CustomRange": 12,
+    "MinRange": 1,
+    "ActionPointCost": 1,
+    "AbilityParamsSource": "None",
+    "PsychicPower": "Minor",
+    "ParamsSkill": "SkillAthletics",
+    "CooldownRounds": 0,
+    "CanTargetPoint": true,
+    "CanTargetEnemies": false,
+    "CanTargetFriends": false,
+    "CanTargetSelf": false,
+    "Hidden": false,
+    "DisableBestShootingPosition": true,
+    "NeedEquipWeapons": false,
+    "NotOffensive": true,
+    "ShowInDialogue": false,
+    "IsStarshipAbility": false,
+    "EffectOnAlly": "None",
+    "EffectOnEnemy": "None",
+    "m_Parent": null,
+    "Animation": "Directional",
+    "CastInOffHand": false,
+    "UseOnMechadendrite": false,
+    "UsedMechadendrite": "Utility",
+    "m_TargetMapObjects": false,
+    "IsFreeAction": false,
+    "ShouldTurnToTarget": true,
+    "m_IsStratagem": false,
+    "UsingInThreateningArea": "CanUseWithoutAOO",
+    "UsingInOverwatchArea": "WillNotCauseAttack",
+    "CombatStateRestriction": "InCombatOnly",
+    "m_AbilityGroups": [],
+    "MaterialComponent": {
+      "m_Item": null,
+      "Count": 1
+    },
+    "DisableLog": false,
+    "ResourceAssetIds": [],
+    "m_FXSettings": "!bp_265e38a5ab1751a4b403936c8c853789",
+    "m_AbilityTag": "None",
+    "m_CombatHudCommandsOverride": null,
+    "Author": "Unknown",
+    "KeepTargetEntityOnPointCast": false,
+    "SnapTargetPointToRange": false
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

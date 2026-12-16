@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "The {g|Encyclopedia:RateOfFire}rate of fire{/g} of your bolt, melta, plasma, and flame weapons is increased by +20%."
+      "Text": "The {g|Encyclopedia:RateOfFire}rate of fire{/g} of your bolt, melta, plasma and flame weapons and the Terminator Assault Cannon increases by +20%."
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "Jinx"
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "Terminator Power Fist"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "Crushing Blow deals +25% damage against enemies with at least 60% armour or the Machine trait. The bonus applies once.\nOff hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "Terminator Storm Bolter"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Honours"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "A veteran kneels before the Watch Commander to receive the Crux Terminatus. When he rises, he has earned the right to wear Tactical Dreadnought armour.\n\nRequires an Adeptus Astartes of level 36 or higher. Unlocks Terminator armour and weapons. Adds a helmet, six weapons and a suit of Terminator armour to the inventory once per character. The suit bears the heraldry of the wearer’s Chapter, if known.\n\nEquip a ranged weapon in the main hand and a melee weapon in the off hand."
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Crux Terminatus"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "Some say that a splinter of the Emperor’s own armour lies at the heart of the Crux. Few who have felt a killing blow glance aside care to question the tale.\n\nWhile Terminator armour is equipped, the wearer has a 33% chance to negate each instance of incoming damage."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Deathwatch Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Black Templars Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Blood Angels Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Dark Angels Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Imperial Fists Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Iron Hands Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Raven Guard Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Salamanders Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Space Wolves Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Ultramarines Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "White Scars Terminator Armour"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours. Grants 80% armour, 8 deflection and +20 Strength. Crux Terminatus gives the wearer a 33% chance to negate each instance of incoming damage. Grants Teleport Strike once per combat. Both weapon sets are restricted to Terminator wargear."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Storm Bolter"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Bolter Discipline grants +10 effective Ballistic Skill during bursts. Recoil is 20.\nMain hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Power Fist"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Crushing Blow deals +25% damage against enemies with at least 60% armour or the Machine trait. The bonus applies once.\nOff hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Assault Cannon"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "Rending ignores 5 more points of armour per consecutive hit on the same enemy in a burst, up to 25.\nMain hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Heavy Flamer"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "Purging Flame inflicts Burning at power 15. The two attacks cost 1 AP and 2 AP. Capacity is 10.\nMain hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Power Sword"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "Master-crafted grants +25% parry. Sweeping attacks cost 1 AP.\nOff hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Thunder Hammer"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "Thunderous Impact staggers enemies hit by the area attack for 1 round. Each has a 20% chance to fall prone for 1 round.\nOff hand only. Requires Terminator Honours and Terminator armour."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Storm Shield"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "Off hand only. Requires Terminator Honours and Terminator armour. Grants a 35% chance to block."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator Helmet"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "Requires Terminator Honours and Terminator armour.\nAuto-senses grant +{uip|Armour|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:WarhammerArmourGlossary}armour{/g} and +{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:SkillAwareness}Awareness{/g}."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Beneath the collar, where the black lacquer ends, a dozen Chapter badges have been cut into the ceramite. There is room for one more."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "A Sword Brother gave the last link of his weapon chain to the armourers of the Watch. They forged it into the clasp of this gorget. When his Vigil ends, the link will return to his crusade, with or without him."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "On the inside of the left vambrace, a son of Sanguinius has engraved a single feather. Each barb is a line of the prayer he recited when the Thirst was upon him."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The serf who stripped this suit for reconsecration found a sealed confession beneath the bone-white plate of the gorget. The next page of the armoury ledger has been cut away."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The ship’s log gives the hour at which the last bulkhead fell. A son of Dorn held the passage in this plate for six hours more. The deckhands still call it Dorn’s Gate."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The maintenance rolls for this suit bear the marks of nine different augmetic hands. All nine belonged to the same son of Ferrus Manus."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "For three days a son of Corax stood motionless in this armour among the funerary statues of a conquered world. On the fourth, the xenos governor came to lay a wreath."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Six small handprints gleam in the copper lining of the breastplate. A smith of Nocturne took the impressions from the children he carried out of a burning hab-block."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "A saga in Fenrisian runes winds round the inner rim of the gorget. It breaks off in the middle of a verse. The last of the pack is still keeping his Long Vigil."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "A precept from the Codex Astartes occupies a single line on the inside of the vambrace. The marginalia, in thirteen different hands, cover every inch of the remaining ceramite."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "A strip of hide from Chogoris lines the gorget. Upon it a son of the Khan has traced the course of a river, from its source in the high grass to the ford where he first sat a horse."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "As the seals close, the world falls silent save for the beating of two hearts. Then the auto-senses awaken, and the wearer hears the scrape of a claw on the far side of a bulkhead."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Both barrels have been replaced many times. The armourers have left the words scratched into the casing in a dead brother’s hand. “If you hear my bolter, follow the sound.”"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The ridges of a voidship’s inner hatch are still stamped into the knuckles of this gauntlet. The men on the other side had reached the last verse of the Litany of a Good Death when the hatch began to open."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "As the armoury serf lifted the seals, the barrels turned a fraction of a revolution of their own accord. The old man bowed his head. “Aye, my lord. Soon.”"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The hulk was purged in a single watch. For seven years thereafter, the serfs who tended this flamer swore they could hear scratching inside its empty fuel tanks."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "An armourer has ground a name from the dedication on the blade. Beneath the scar, in a second hand, four words remain. “He kept his oath.”"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "When the last bell of a desecrated shrine world was cast down, a Techmarine of the Watch salvaged its bronze. A sliver of it rings in the head of this hammer."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "The brothers who sheltered behind this shield cut their names into its inner face. The last name, set apart from the rest, belongs to the one who held it."
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Teleport Strike"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "Once per combat, spend 1 AP to teleport to an empty, visible cell within 12 cells. There must be room for the entire suit."
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "Terminator"
     }
   }
 }

@@ -14,13 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Manifest:
     UniqueName: Deathwatch
-    Version: 1.1.4
+    Version: 1.2.0
     DisplayName: Deathwatch - Play as a Space Marine
-    Description: Create and play a Deathwatch Space Marine in the base campaign.
-      A fully converted character creator (Chapter, Speciality, Deed of Renown, Burden
-      of Service), full-size armoured Astartes with per-Chapter heraldry, custom
-      voices, and an Astartes arsenal. Requires the Infinite Museion DLC. Saves containing
-      a marine require this mod; saves without one are unaffected.
+    Description: "Create and play a Deathwatch Space Marine in the base campaign. A fully converted character creator (Chapter, Speciality, Deed of Renown, Burden of Service), full-size armoured Astartes with per-Chapter heraldry, custom voices, and an Astartes arsenal. Earn Terminator Honours from level 36 to unlock Chapter armour and Teleport Strike. Requires the Infinite Museion DLC. Saves containing a marine require this mod. Keep a separate save from before the update."
     Author: Sternab
     Repository: https://github.com/Sternab/RogueTrader-Deathwatch
     HomePage: 
@@ -30,4 +26,4 @@ MonoBehaviour:
   Settings:
     RelativeThumbnailPath: 
     WorkshopDescription: 
-    WorkshopId: 
+    WorkshopId:

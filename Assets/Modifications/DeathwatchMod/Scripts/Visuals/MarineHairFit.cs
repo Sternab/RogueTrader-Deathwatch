@@ -24,9 +24,9 @@ namespace DeathwatchMod
     //
     // Also fixes a SIDE BUG found in the same investigation: some human beard EEs carry SkeletonModifiers (e.g.
     // EE_Beard01Medium sets Jaw_Scale to 0.7) which fire on the marine by bone-name match and shrink the actual
-    // jaw. Neutralised per-character via the engine's own veto: append the marine body EE to the modifier's
+    // jaw. Neutralised per-character via the engine's own veto: append the native Marine head EE to the modifier's
     // IgnoreIfCharacterContainsEE list (Character.cs:735 intersects it with the wearer's EE list), so only
-    // characters wearing a marine body ignore it -- humans keep the modifier.
+    // native heads ignore it. A Marine body carrying a human head keeps the human modifier.
     //
     // TUNING: scale/offset constants below are first-pass values from the Head01 human-vs-marine measurements.
     // With VerboseLogging=true a live tuner is spawned: Ctrl+F9 cycles the parameter, F9/Shift+F9 adjusts it,
@@ -48,7 +48,6 @@ namespace DeathwatchMod
 
         private sealed class CloneEntry { public int Version; public Mesh Clone; }
         private static readonly Dictionary<Mesh, CloneEntry> s_clones = new Dictionary<Mesh, CloneEntry>();
-        private static readonly HashSet<EquipmentEntity> s_modifiersNeutralised = new HashSet<EquipmentEntity>();
         private static int s_paramsVersion;
 
         // Human/Any hair+beard only: the _M_SM natives already fit, and the name gate keeps real helmets
@@ -85,33 +84,29 @@ namespace DeathwatchMod
             return clone;
         }
 
-        // Kill the human EE's SkeletonModifiers for marine wearers (the Jaw_Scale-0.7 bug): append the wearer's
-        // marine body EE to each modifier's IgnoreIfCharacterContainsEE. Session-long mutation of the shared EE
-        // asset, but scoped by the engine itself -- the veto only fires for characters wearing that body EE.
-        internal static void NeutraliseSkeletonModifiers(Character character, EquipmentEntity ee)
+        // A shared human beard can also be worn by a Renegade with an Astartes
+        // body. The jaw exemption must follow the native skull, never the body.
+        internal static EquipmentEntity NativeHead(Character character)
+        {
+            foreach (var e in character.EquipmentEntities)
+                if (e != null && e.name.StartsWith("EE_Head", StringComparison.Ordinal)
+                    && e.name.EndsWith("_M_SM", StringComparison.Ordinal)) return e;
+            return null;
+        }
+        internal static void NeutraliseSkeletonModifiers(EquipmentEntity marker, EquipmentEntity ee)
         {
             if (ee.SkeletonModifiers == null || ee.SkeletonModifiers.Count == 0) return;
-            if (s_modifiersNeutralised.Contains(ee)) return;
-
-            EquipmentEntity marker = null;
-            foreach (var e in character.EquipmentEntities)
-                if (e != null && e.name.StartsWith("EE_Body", StringComparison.Ordinal) && e.name.Contains("_M_SM")) { marker = e; break; }
-            if (marker == null) return;                          // no marine body EE on this character -- leave it
-
             foreach (var bone in ee.SkeletonModifiers)
             {
                 if (bone == null) continue;
                 if (bone.IgnoreIfCharacterContainsEE == null) bone.IgnoreIfCharacterContainsEE = new List<EquipmentEntity>();
                 if (!bone.IgnoreIfCharacterContainsEE.Contains(marker)) bone.IgnoreIfCharacterContainsEE.Add(marker);
             }
-            s_modifiersNeutralised.Add(ee);
-            DeathwatchModMain.LogDebug("[HairFit] neutralised " + ee.SkeletonModifiers.Count + " skeleton modifier(s) on " + ee.name + " for marine wearers.");
         }
     }
 
     // The interception: swap human hair/beard meshes for fitted clones for the duration of the merge, then
-    // restore. Marine rigs only (the MaleSpaceMarine skeleton -- vanilla Ulfar shares it but never wears human
-    // hair, so the gate is sufficient and needs no unit lookup). BuildMesh runs on equipment change (IsDirty)
+    // restore. Require a native Marine head and rig. BuildMesh runs on equipment change (IsDirty)
     // for doll, in-game body and inventory paperdoll alike, so one patch covers all three.
     [HarmonyPatch(typeof(Character), "BuildMesh")]
     internal static class Character_BuildMesh_MarineHairFit_Patch
@@ -126,8 +121,12 @@ namespace DeathwatchMod
             {
                 s_swapped.Clear();
                 if (__instance == null || __0 == null) return;
-                if (__instance.Skeleton == null || !__instance.Skeleton.name.Contains("MaleSpaceMarine")) return;   // marine rigs only
+                // MaleSpaceMarine+HumanFace already fits human hair and beards.
+                // Applying our larger skull correction there offsets them a second time.
+                if (__instance.Skeleton == null || __instance.Skeleton.name != "MaleSpaceMarine") return;
 
+                var nativeHead = MarineHairFit.NativeHead(__instance);
+                if (nativeHead == null) return;
                 foreach (var kv in __0)
                 {
                     var part = kv.Key;
@@ -137,7 +136,7 @@ namespace DeathwatchMod
                     bool beard = !hair && MarineHairFit.IsHumanBeard(ee);
                     if (!hair && !beard) continue;
 
-                    MarineHairFit.NeutraliseSkeletonModifiers(__instance, ee);
+                    MarineHairFit.NeutraliseSkeletonModifiers(nativeHead, ee);
 
                     var renderer = part.SkinnedRenderer;
                     var mesh = renderer != null ? renderer.sharedMesh : null;

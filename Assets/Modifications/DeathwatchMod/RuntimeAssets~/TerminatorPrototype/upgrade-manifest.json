@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "minimumLevel": 36,
+  "armour": {
+    "7cc05a3f6d51586785348d942ada8df7": "Deathwatch",
+    "e706cec5f19951bf870709de858f50d2": "BlackTemplars",
+    "bad81c84ded85fa0afaa4c6028ba5ae1": "BloodAngels",
+    "f88f03dc2b6c520d98959ab676823881": "DarkAngels",
+    "6afd979c4a355cb58140e0fd0c206ce1": "ImperialFists",
+    "c29694e6fd735115b122371c932ebe3b": "IronHands",
+    "978f93bb5787502dbd4e0b0c1a91c286": "RavenGuard",
+    "cac930d9df6c5587b8e4f1dcba83e4a1": "Salamanders",
+    "fc9c5115c396564781ac8895c7ab8fe9": "SpaceWolves",
+    "b81b1aaa9f4052b7b5814304b63375e9": "Ultramarines",
+    "38b90b4c8dc25b29a7d0175438609f36": "WhiteScars"
+  },
+  "weapons": {
+    "ea80e4266eb94f60965af20beb17fd1c": {
+      "key": "StormBolter",
+      "mesh": "stormbolter",
+      "kind": "ranged",
+      "hand": "primary",
+      "sourceRules": "DW_TerminatorStormBolter_Prototype"
+    },
+    "c6f7362b123b49b89cd225ca93174abc": {
+      "key": "PowerFist",
+      "mesh": "powerfist",
+      "kind": "melee",
+      "hand": "secondary",
+      "sourceRules": "DW_TerminatorPowerFist_Prototype"
+    },
+    "fb8185cd6adc567d96d8c005866a2d1a": {
+      "key": "AssaultCannon",
+      "mesh": "assaultcannon",
+      "kind": "ranged",
+      "hand": "primary",
+      "sourceRules": "HeavyStubber_Item"
+    },
+    "2544e849362f5de886294fae9e0ee73d": {
+      "key": "HeavyFlamer",
+      "mesh": "heavyflamer",
+      "kind": "ranged",
+      "hand": "primary",
+      "sourceRules": "HeavyFlamer_Item"
+    },
+    "b3bccee670b05337a1a077329c49d8fb": {
+      "key": "PowerSword",
+      "mesh": "powersword",
+      "kind": "melee",
+      "hand": "secondary",
+      "sourceRules": "PowerSword_Item"
+    },
+    "dc6d2d042a655e269d5152b31cdfdd02": {
+      "key": "ThunderHammer",
+      "mesh": "thunderhammer",
+      "kind": "melee",
+      "hand": "secondary",
+      "sourceRules": "ThunderHammer_Item"
+    },
+    "9b242263aa6955fda1fd8837a923d6ac": {
+      "key": "StormShield",
+      "mesh": "stormshield",
+      "kind": "shield",
+      "hand": "secondary",
+      "sourceRules": "ShieldCH01_Item"
+    }
+  },
+  "icons": {
+    "8678df18a10659a591064dae11a1b86a": "honours.png",
+    "4400de01c0d95df2b907865d20df4245": "honours.png",
+    "04f52463c0525e189a9596db4eb3c13d": "teleport-strike.png",
+    "7cc05a3f6d51586785348d942ada8df7": "armour-Deathwatch.png",
+    "e706cec5f19951bf870709de858f50d2": "armour-BlackTemplars.png",
+    "bad81c84ded85fa0afaa4c6028ba5ae1": "armour-BloodAngels.png",
+    "f88f03dc2b6c520d98959ab676823881": "armour-DarkAngels.png",
+    "6afd979c4a355cb58140e0fd0c206ce1": "armour-ImperialFists.png",
+    "c29694e6fd735115b122371c932ebe3b": "armour-IronHands.png",
+    "978f93bb5787502dbd4e0b0c1a91c286": "armour-RavenGuard.png",
+    "cac930d9df6c5587b8e4f1dcba83e4a1": "armour-Salamanders.png",
+    "fc9c5115c396564781ac8895c7ab8fe9": "armour-SpaceWolves.png",
+    "b81b1aaa9f4052b7b5814304b63375e9": "armour-Ultramarines.png",
+    "38b90b4c8dc25b29a7d0175438609f36": "armour-WhiteScars.png",
+    "15d01cdf5f8c57ce9c65ace02141919d": "helmet.png",
+    "ea80e4266eb94f60965af20beb17fd1c": "stormbolter.png",
+    "c6f7362b123b49b89cd225ca93174abc": "powerfist.png",
+    "fb8185cd6adc567d96d8c005866a2d1a": "assaultcannon.png",
+    "2544e849362f5de886294fae9e0ee73d": "heavyflamer.png",
+    "b3bccee670b05337a1a077329c49d8fb": "powersword.png",
+    "dc6d2d042a655e269d5152b31cdfdd02": "thunderhammer.png",
+    "9b242263aa6955fda1fd8837a923d6ac": "stormshield.png"
+  },
+  "chapters": {
+    "d02ff6ea509442b3b0b2e97c23b267b3": "e706cec5f19951bf870709de858f50d2",
+    "03376c672f294f13aeac98740ec61f56": "bad81c84ded85fa0afaa4c6028ba5ae1",
+    "7e135a087189433cbd321568c989154e": "f88f03dc2b6c520d98959ab676823881",
+    "40dee91477e8483291e6427e087e23a1": "6afd979c4a355cb58140e0fd0c206ce1",
+    "4728d63f41b844a4b67738cd195b6502": "c29694e6fd735115b122371c932ebe3b",
+    "750624bd22584374b06fb031df9ba46c": "978f93bb5787502dbd4e0b0c1a91c286",
+    "29576f957088476287bd9d11b7586726": "cac930d9df6c5587b8e4f1dcba83e4a1",
+    "ce0a98d8111b43fb8eee024c28eb1fe1": "fc9c5115c396564781ac8895c7ab8fe9",
+    "504a68917a9d47c8a05d8b8bf40a66db": "b81b1aaa9f4052b7b5814304b63375e9",
+    "54787d5b3495488493df14b3797b7fdf": "38b90b4c8dc25b29a7d0175438609f36"
+  },
+  "buildStatus": "local-playtest",
+  "honours": "8678df18a10659a591064dae11a1b86a",
+  "protection": "4400de01c0d95df2b907865d20df4245",
+  "teleport": "04f52463c0525e189a9596db4eb3c13d",
+  "defaultArmour": "7cc05a3f6d51586785348d942ada8df7",
+  "helmet": "15d01cdf5f8c57ce9c65ace02141919d",
+  "receipts": {
+    "armour": "f7fdf724e43f5de6b976bd9b7b3cca25",
+    "15d01cdf5f8c57ce9c65ace02141919d": "c0906b239e4f5f17a8e1bbbd66e7d815",
+    "ea80e4266eb94f60965af20beb17fd1c": "d3cf6c79430b543ea6e7051236f52c73",
+    "c6f7362b123b49b89cd225ca93174abc": "5a12cf66a9ea5f09bec7daf5ffe3d546",
+    "fb8185cd6adc567d96d8c005866a2d1a": "095ed4199c3e52aaa480a2e214d9bffd",
+    "2544e849362f5de886294fae9e0ee73d": "759aba92d81a584ea42af2cfba3ad12f",
+    "b3bccee670b05337a1a077329c49d8fb": "cf35b4b73d6352e3b1a8c08c1ff2549f",
+    "dc6d2d042a655e269d5152b31cdfdd02": "0b94a3ed29ab5274af925b9df1a71294",
+    "9b242263aa6955fda1fd8837a923d6ac": "f7006ca8f4df5ac3b4898adcf2fd3446"
+  }
+}

@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "Die {g|Encyclopedia:RateOfFire}Feuergeschwindigkeit{/g} deiner Bolter-, Melta-, Plasma- und Flammenwaffen wird um +20 % erhöht."
+      "Text": "Die {g|Encyclopedia:RateOfFire}Feuergeschwindigkeit{/g} deiner Bolter-, Melta-, Plasma- und Flammenwaffen sowie der Terminator-Sturmkanone erhöht sich um +20 %."
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "Verhexen"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Ehren"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "Ein Veteran kniet vor dem Kommandanten der Wacht nieder, um das Crux Terminatus zu empfangen. Wenn er sich erhebt, darf er die Taktische Cybotrüstung tragen.\n\nNur für Angehörige des Adeptus Astartes ab Stufe 36. Schaltet Terminatorrüstungen und die zugehörigen Waffen frei. Einmal pro Charakter werden dem Inventar ein Helm, sechs Waffen und eine Terminatorrüstung hinzugefügt. Ist der Orden des Trägers bekannt, trägt die Rüstung dessen Wappen.\n\nLege eine Fernkampfwaffe in der Primärhand und eine Nahkampfwaffe in der Nebenhand an."
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Crux Terminatus"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "Im Herzen des Crux soll ein Splitter der Rüstung des Imperators ruhen. Wer je gespürt hat, wie ein tödlicher Hieb an ihm abglitt, zweifelt kaum an dieser Überlieferung.\n\nSolange der Träger eine Terminatorrüstung trägt, besteht jedes Mal, wenn er Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Deathwatch"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Black Templars"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Blood Angels"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Dark Angels"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Imperial Fists"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Iron Hands"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Raven Guard"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Salamanders"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Space Wolves"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der Ultramarines"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorrüstung der White Scars"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren. Gewährt 80 % Rüstung, 8 Ablenkung und +20 Stärke. Dank des Crux Terminatus besteht jedes Mal, wenn der Träger Schaden erleiden würde, eine Chance von 33 %, diesen vollständig zu verhindern. Gewährt einmal pro Kampf einen Teleportangriff. In beiden Waffensets kann nur Terminator-Ausrüstung angelegt werden."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Sturmbolter"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Bolterdisziplin gewährt bei Feuerstößen +10 auf die effektive Ballistische Fertigkeit. Der Rückstoß beträgt 20.\nNur für die Primärhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Energiefaust"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Zerschmetternder Schlag verursacht +25 % Schaden gegen Gegner mit mindestens 60 % Rüstung oder dem Merkmal Maschine. Der Bonus gilt nur einmal.\nNur für die Nebenhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Sturmkanone"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "Rüstungsbrecher ignoriert bei jedem Folgetreffer desselben Feuerstoßes auf denselben Gegner 5 weitere Rüstungspunkte, bis zu 25.\nNur für die Primärhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Schwerer Terminator-Flammenwerfer"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "Läuternde Flamme verursacht Brennen der Stärke 15. Die Angriffe kosten 1 AP und 2 AP. Das Magazin fasst 10 Schuss.\nNur für die Primärhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Energieschwert"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "Meisterarbeit gewährt +25 % auf die Paradechance. Rundumschläge kosten 1 AP.\nNur für die Nebenhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Energiehammer"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "Donnerschlag lässt die vom Flächenangriff getroffenen Gegner 1 Runde lang taumeln. Jeder von ihnen wird mit 20 % Wahrscheinlichkeit für 1 Runde zu Boden geworfen.\nNur für die Nebenhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminator-Sturmschild"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "Nur für die Nebenhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung. Gewährt eine Blockchance von 35 %."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatorhelm"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "Erfordert die Terminator-Ehren und eine Terminatorrüstung.\nDie Autosinne gewähren +{uip|Armour|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:WarhammerArmourGlossary}Rüstung{/g} und +{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:SkillAwareness}Achtsamkeit{/g}."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Unter dem Kragen, wo der schwarze Lack endet, sind die Wappen eines Dutzends Orden ins Ceramit geritzt. Für eines ist noch Platz."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Ein Schwertbruder übergab den Rüstmeistern der Wacht das letzte Glied seiner Waffenkette. Sie schmiedeten daraus die Schließe dieses Halsbergs. Wenn seine Wacht endet, kehrt das Glied zu seinem Kreuzzug zurück. Mit ihm oder ohne ihn."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Auf die Innenseite der linken Armschiene hat ein Sohn des Sanguinius eine einzelne Feder graviert. Jeder ihrer Äste ist eine Zeile des Gebets, das er sprach, als ihn der Durst überkam."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Als ein Leibeigener die Rüstung zur erneuten Weihe zerlegte, fand er unter der knochenweißen Halsplatte ein versiegeltes Geständnis. Die nächste Seite im Buch der Rüstkammer wurde herausgeschnitten."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Das Logbuch vermerkt die Stunde, zu der das letzte Schott fiel. Ein Sohn Dorns hielt den Gang in dieser Rüstung noch sechs Stunden lang. Die Decksmannschaft nennt ihn bis heute Dorns Tor."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Die Wartungsprotokolle dieser Rüstung tragen die Abdrücke von neun verschiedenen bionischen Händen. Alle neun gehörten demselben Sohn des Ferrus Manus."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Drei Tage lang stand ein Sohn des Corax in dieser Rüstung reglos zwischen den Grabstatuen einer eroberten Welt. Am vierten kam der Xenos-Gouverneur, um einen Kranz niederzulegen."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Sechs kleine Handabdrücke glänzen im kupfernen Futter des Brustpanzers. Ein Schmied von Nocturne verewigte hier die Hände der Kinder, die er aus einem brennenden Wohnblock getragen hatte."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "In fenrisischen Runen zieht sich eine Saga am Innenrand des Halsbergs entlang. Sie bricht mitten im Vers ab. Der Letzte des Rudels hält noch immer seine Lange Wacht."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Ein Leitsatz aus dem Codex Astartes nimmt auf der Innenseite der Armschiene eine einzige Zeile ein. Die Randbemerkungen von dreizehn verschiedenen Händen füllen den Rest des Ceramits bis auf den letzten Fingerbreit."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Ein Streifen Leder von Chogoris füttert den Halsberg. Ein Sohn des Khans hat darauf den Lauf eines Flusses nachgezeichnet, von der Quelle im hohen Gras bis zur Furt, an der er zum ersten Mal auf einem Pferd saß."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Als sich die Dichtungen schließen, verstummt die Welt. Nur zwei Herzen schlagen. Dann erwachen die Autosinne und der Träger hört jenseits eines Schotts eine Kralle über Metall scharren."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Beide Läufe wurden schon oft ausgetauscht. Die Rüstmeister ließen die Worte stehen, die ein gefallener Bruder ins Gehäuse geritzt hatte. „Wenn du meinen Bolter hörst, folge dem Klang.“"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "In den Knöcheln dieses Panzerhandschuhs zeichnet sich noch das Profil einer inneren Schiffsluke ab. Die Männer auf der anderen Seite waren beim letzten Vers der Litanei vom guten Tod angelangt, als sich die Luke zu öffnen begann."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Als der alte Leibeigene der Rüstkammer die Siegel löste, drehten sich die Läufe von selbst ein kleines Stück. Der Alte neigte den Kopf. „Ja, mein Herr. Bald.“"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "In einer einzigen Wache wurde der Space Hulk gesäubert. Sieben Jahre lang schworen die Leibeigenen, die den Flammenwerfer warteten, aus den leeren Tanks ein Kratzen zu hören."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Ein Rüstmeister hat einen Namen aus der Widmung auf der Klinge geschliffen. Unter der Scharte stehen noch vier Worte von anderer Hand. „Er hielt seinen Eid.“"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Als die letzte Glocke einer entweihten Schreinwelt stürzte, barg ein Techmarine der Wacht ihre Bronze. Ein Splitter davon klingt im Kopf dieses Hammers nach."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Die Brüder, die hinter diesem Schild Schutz fanden, ritzten ihre Namen in seine Innenseite. Der letzte Name steht abseits. Er gehört dem Bruder, der den Schild hielt."
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "Terminator-Energiefaust"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "Zerschmetternder Schlag verursacht +25 % Schaden gegen Gegner mit mindestens 60 % Rüstung oder dem Merkmal Maschine. Der Bonus gilt nur einmal.\nNur für die Nebenhand. Erfordert die Terminator-Ehren und eine Terminatorrüstung."
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "Terminator-Sturmbolter"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Teleportangriff"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "Einmal pro Kampf kannst du für 1 AP auf ein freies, sichtbares Feld in bis zu 12 Feldern Entfernung teleportieren. Die Rüstung muss dort vollständig Platz haben."
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "Terminator"
     }
   }
 }

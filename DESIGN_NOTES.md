@@ -5,18 +5,24 @@ would ask before (or instead of) reading the source.
 
 ## Design principles
 
-- **Data-first.** Everything the engine can express as data is data: ~80 blueprints (`.jbp`) carry the
-  chapters, specialities, deeds, burdens, portraits, voices, items and the Astartes baseline; five
-  registered `.jbp_patch` files make the only edits to vanilla blueprints (documented in
-  `Assets/Modifications/DeathwatchMod/Blueprints/PATCHES.md`). The Harmony assembly is small (~10
-  focused files), and every patch that must be runtime carries a comment explaining exactly why it
-  cannot be data.
-- **Scoped to this mod's marine.** Gameplay patches gate on the mod-owned Astartes race blueprint, not
-  on `RaceId` or Space Marine facts, which vanilla Ulfar and Uralon also carry. A player who never
-  creates a marine keeps a byte-identical vanilla experience (plus three extra voices and eleven
-  portraits in the character creator).
+- **Data-first.** The mod includes 194 blueprints and nine registered blueprint patches.
+  [PATCHES.md](Assets/Modifications/DeathwatchMod/Blueprints/PATCHES.md) lists the changes to vanilla data.
+- **Scope.** The custom character uses the Deathwatch race. Terminator Honours also checks
+  eligible Astartes, including Ulfar and qualifying Renegade Astartes. Equipping the suit
+  activates its dedicated rig. Removing it restores the Marine's regular appearance.
 - **All-or-nothing loading.** If a game update breaks a patch target, the mod unpatches itself and logs
   "game version incompatible" instead of half-working.
+
+## Terminator equipment and movement
+
+The game loads the prebuilt rig from `TerminatorPrototype/terminator-native.bundle`.
+The hero, progression, hand restrictions and one-time equipment grants are handled by the
+gameplay scripts. The runtime manifest maps the Chapter suits and the equipment blueprints.
+Keep these identifiers stable when updating the mod so existing saves retain their items.
+
+Charge uses a temporary 2×2 footprint for path and target checks before combat. Ordinary
+exploration keeps its one-tile blocker. The animation selector checks the active ability
+as well as the movement agent because the game can pick a clip before it sets the charge flag.
 
 ## "Isn't the chapter pauldron just a fake shoulder pad rendered over the real one?"
 
@@ -46,7 +52,7 @@ difference. That would be a far worse outcome for everyone.
 
 **What this mod changes for everyone (marine or not):**
 
-- Adds 11 portraits and 3 voices (DW Space Marine, DW Apothecary, Ulfar) to standard character
+- Adds 11 portraits and four voices (DW Space Marine, DW Apothecary, Ulfar, Terminator) to standard character
   creation. By design: they are usable by human characters too.
 - Patches 5 vanilla blueprints as data (CharGenRoot, the Sanctioned Psyker chargen selection, one
   Chapter 3 dialogue cue, the Space Marine immunity feature's display text, Ulfar's voice name).

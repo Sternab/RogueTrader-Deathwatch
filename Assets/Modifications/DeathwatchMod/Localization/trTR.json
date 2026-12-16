@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "Bolt, melta, plazma ve alev silahlarının {g|Encyclopedia:RateOfFire}atış hızı{/g} +%20 artar."
+      "Text": "Bolt, melta, plazma ve alev silahlarının yanı sıra Terminatör Taarruz Topunun da {g|Encyclopedia:RateOfFire}atış hızı{/g} +%20 artar."
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "Nazar"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "Savaş meydanlarında yıllarını geçirmiş bir savaşçı, Crux Terminatus’u almak üzere Nöbet Komutanı’nın önünde diz çöker. Ayağa kalktığında Taktik Dretnot zırhı giyme hakkını kazanmıştır.\n\nYalnızca 36. seviye ve üzerindeki Adeptus Astartes üyeleri içindir. Terminatör zırhı ve silahlarının kilidini açar. Her karakter için yalnızca bir kez envantere bir miğfer, altı silah ve bir takım Terminatör zırhı eklenir. Savaşçının bağlı olduğu Tümen biliniyorsa zırh o Tümenin armasını taşır.\n\nAna ele bir menzilli silah, ikincil ele bir yakın dövüş silahı kuşan."
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Crux Terminatus"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "Nişanın kalbinde İmparator’un kendi zırhından bir parçanın saklı olduğu söylenir. Ölümcül bir darbenin sıyrılıp gittiğini hisseden pek az kişi bu rivayeti sorgular.\n\nTerminatör zırhı kuşanılıyken karakter her hasar alacağında %33 ihtimalle o hasarın tamamını önler."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Ölümnöbeti Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Black Templars Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Kan Melekleri Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Kara Melekler Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Imperial Fists Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Iron Hands Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Raven Guard Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Salamanders Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Uzay Kurtları Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Ultramarines Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "White Scars Terminatör Zırhı"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı gerektirir. %80 Zırh, 8 Saptırma ve +20 Kuvvet verir. Zırhı giyen kişi her hasar alacağında Crux Terminatus %33 ihtimalle o hasarın tamamını önler. Her çatışmada bir kez Işınlanma Taarruzu kullanmanı sağlar. Her iki silah setine de yalnızca Terminatör teçhizatı kuşanılabilir."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Yel Bulonatarı"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Bolter Disiplini, seri atışlarda etkin Atış Becerisine +10 verir. Geri tepme değeri 20’dir.\nYalnızca ana elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Güç Yumruğu"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Ezici Darbe, en az %60 zırhı veya Makine özelliği olan düşmanlara +%25 hasar verir. Bonus yalnızca bir kez uygulanır.\nYalnızca ikincil elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Taarruz Topu"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "Zırh Yırtma, aynı seri atışta aynı düşmana art arda isabet eden her ek mermi için 5 puan daha fazla zırhı yok sayar. Sınır 25 puandır.\nYalnızca ana elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Ağır Alevsaçanı"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "Arındırıcı Alev, 15 gücünde Yanma uygular. Saldırılar 1 EP ve 2 EP harcar. Şarjör kapasitesi 10’dur.\nYalnızca ana elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Güç Kılıcı"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "Usta İşi, savuşturma şansına +%25 verir. Süpürme saldırısı 1 EP harcar.\nYalnızca ikincil elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Gürleyen Çekici"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "Gürleyen Darbe, alan saldırısının isabet ettiği düşmanları 1 raunt boyunca sersemletir. Her biri %20 ihtimalle 1 raunt boyunca yere düşer.\nYalnızca ikincil elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Fırtına Kalkanı"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "Yalnızca ikincil elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir. %35 bloklama şansı verir."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Terminatör Miğferi"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "Terminatör Nişanı ve Terminatör zırhı gerektirir.\nOtomatik algılayıcılar +{uip|Armour|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:WarhammerArmourGlossary}Zırh{/g} ve +{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7} {g|Encyclopedia:SkillAwareness}Farkındalık{/g} verir."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Yakanın altında, siyah cilanın bittiği yerde seramite on iki Tümenin arması kazınmış. Bir arma için daha yer var."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bir Kılıç Kardeşi, silahını bileğine bağlayan zincirin son halkasını Nöbet’in zırh ustalarına verdi. Ustalar halkayı dövüp bu boyunluğun kopçasını yaptılar. Nöbeti sona erdiğinde o halka sefere geri dönecek. Kardeş dönse de dönmese de."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Sanguinius’un oğullarından biri sol kolçağın iç yüzüne tek bir tüy kazımış. Tüyün her bir teli, Susuzluk onu pençesine aldığında okuduğu duanın bir dizesi."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Zırhı yeniden kutsanması için söken hizmetkâr, boyunluğun kemik beyazı levhasının altında mühürlü bir itirafname buldu. Cephanelik defterinin bir sonraki sayfası kesilip alınmış."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Son bölme duvarının yıkıldığı saat geminin seyir defterinde kayıtlı. Dorn’un bir oğlu bu zırhın içinde geçidi altı saat daha savundu. Tayfalar oraya hâlâ Dorn Kapısı der."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Zırhın bakım kayıtlarında dokuz ayrı mekanik elin izi var. Dokuzu da Ferrus Manus’un aynı oğluna aitti."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Corax’ın bir oğlu, fethedilmiş bir dünyada mezar heykellerinin arasında bu zırhın içinde üç gün kıpırdamadan durdu. Dördüncü gün, yabancı ırktan vali çelenk bırakmaya geldi."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Göğüslüğün bakır astarında altı küçük el izi parıldıyor. Nocturne’lü bir demirci, yanan bir konut bloğundan kucağında çıkardığı çocukların ellerini bakıra bastırmış."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Fenris rünleriyle yazılmış bir destan, boyunluğun iç kenarını dolanıyor. Bir dizenin tam ortasında kesiliyor. Sürünün son üyesi hâlâ Uzun Nöbet’ini tutuyor."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Codex Astartes’ten bir öğüt kolçağın içinde tek bir satır tutuyor. On üç ayrı elin kenara düştüğü notlarsa seramitin geri kalanında bir parmak bile yer bırakmamış."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Boyunluğun içi Chogoris’ten getirilmiş bir şerit deriyle kaplı. Han’ın oğullarından biri derinin üzerine bir nehrin yolunu çizmiş. Uzun otların arasındaki kaynaktan ilk kez ata bindiği sığ geçide kadar."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Mühürler kapandığında iki kalbin atışı dışında dünya sessizliğe gömülür. Ardından otomatik algılayıcılar uyanır ve savaşçı bölme duvarının öte yanından bir pençenin sürtünme sesini duyar."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Her iki namlu da defalarca değiştirildi. Silah ustaları, ölen bir kardeşin gövdeye kazıdığı sözlere dokunmadılar. “Bulonatarımın sesini duyarsan o sesi izle.”"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bir uzay gemisinin iç kapağındaki kabartmaların izi hâlâ bu eldivenin boğumlarında. Kapak açılmaya başladığında öte yandaki adamlar Hayırlı Ölüm Duası’nın son dizesine gelmişlerdi."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Cephanelik hizmetkârı mühürleri kaldırınca namlular kendiliğinden biraz döndü. İhtiyar başını eğdi. “Evet, efendim. Yakında.”"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Uzay enkazı tek nöbette arındırıldı. Sonraki yedi yıl boyunca bu alevsaçanın bakımını yapan hizmetkârlar, boş yakıt depolarının içinden tırmalama sesleri geldiğine yemin ettiler."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bir silah ustası, kılıcın üzerindeki ithaftan bir ismi kazımış. Yara izinin altında başka bir elin yazdığı dört kelime kalmış. “O, verdiği sözü tuttu.”"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Kutsallığı kirletilmiş bir mabet dünyasının son çanı da devrildiğinde Nöbet’in bir Tekno Piyadesi çanın bronzunu kurtardı. Bir parçası hâlâ bu çekicin başında çınlıyor."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bu kalkanın ardına sığınan kardeşler isimlerini kalkanın iç yüzüne kazıdılar. Ötekilerden ayrı duran son isim, kalkanı tutan kardeşe ait."
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "Terminatör Güç Yumruğu"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "Ezici Darbe, en az %60 zırhı veya Makine özelliği olan düşmanlara +%25 hasar verir. Bonus yalnızca bir kez uygulanır.\nYalnızca ikincil elde kullanılır. Terminatör Nişanı ve Terminatör zırhı gerektirir."
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "Terminatör Yel Bulonatarı"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Işınlanma Taarruzu"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "Her çatışmada bir kez 1 EP harcayarak görüş alanında, en fazla 12 kare uzaktaki boş bir kareye ışınlan. Hedefte zırhın tamamı için yeterli yer olmalı."
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "Terminatör"
     }
   }
 }

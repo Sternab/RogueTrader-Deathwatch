@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "La {g|Encyclopedia:RateOfFire}cadence de tir{/g} de vos armes bolter, melta, plasma et à flammes est augmentée de +20%."
+      "Text": "La {g|Encyclopedia:RateOfFire}cadence de tir{/g} de vos armes bolter, melta, plasma et à flammes ainsi que du canon d’assaut Terminator augmente de +20 %."
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "Porte-malheur"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Honneurs Terminator"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "Un vétéran s’agenouille devant le Maître du Guet pour recevoir la Crux Terminatus. Lorsqu’il se relève, il a gagné le droit de revêtir l’armure Dreadnought tactique.\n\nRéservé aux membres de l’Adeptus Astartes de niveau 36 ou supérieur. Débloque les armes et les armures Terminator. Une fois par personnage, un casque, six armes et une armure Terminator sont ajoutés à l’inventaire. Si le Chapitre du porteur est connu, l’armure en arbore les armoiries.\n\nÉquipez une arme à distance en main dominante et une arme de corps à corps en main secondaire."
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Crux Terminatus"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "On dit qu’un éclat de l’armure de l’Empereur en personne repose au cœur de la Crux. Rares sont ceux qui, ayant senti dévier un coup mortel, osent mettre en doute ce récit.\n\nTant qu’il porte une armure Terminator, le porteur a 33 % de chances d’annuler la totalité des dégâts chaque fois qu’il devrait en subir."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator de la Deathwatch"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Black Templars"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Blood Angels"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Dark Angels"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Imperial Fists"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Iron Hands"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator de la Raven Guard"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Salamanders"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Space Wolves"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des Ultramarines"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armure Terminator des White Scars"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator. Confère 80 % d’armure, 8 points de déflexion et +20 en Force. Chaque fois que le porteur doit subir des dégâts, la Crux Terminatus lui donne 33 % de chances de les annuler intégralement. Confère Assaut téléporté une fois par combat. Les deux jeux d’armes sont réservés à l’équipement Terminator."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Bolter Storm Terminator"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Discipline du bolter accorde +10 à la Capacité de Tir effective lors des tirs en rafale. Le recul est de 20.\nMain dominante uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Gantelet énergétique Terminator"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Coup écrasant inflige +25 % de dégâts aux ennemis ayant au moins 60 % d’armure ou le trait Machine. Ce bonus ne s’applique qu’une fois.\nMain secondaire uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Canon d’assaut Terminator"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "Perforation ignore 5 points d’armure supplémentaires par touche consécutive sur le même ennemi au cours d’une rafale, jusqu’à 25 points.\nMain dominante uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Lance-flammes lourd Terminator"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "Flamme purificatrice inflige Brûlure de puissance 15. Les attaques coûtent 1 PA et 2 PA. Le chargeur contient 10 munitions.\nMain dominante uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Épée énergétique Terminator"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "Arme de maître confère +25 % de chances de parade. Le balayage coûte 1 PA.\nMain secondaire uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Marteau Thunder Terminator"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "Impact tonitruant fait chanceler les ennemis touchés par l’attaque de zone pendant 1 round. Chacun a 20 % de chances d’être renversé pendant 1 round.\nMain secondaire uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Bouclier Storm Terminator"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "Main secondaire uniquement. Requiert les Honneurs Terminator et une armure Terminator. Confère 35 % de chances de blocage."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Casque Terminator"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "Requiert les Honneurs Terminator et une armure Terminator.\nLes auto-sens confèrent +{uip|Armour|e74e3edc09334be28291774d5e6fd7b7} en {g|Encyclopedia:WarhammerArmourGlossary}armure{/g} et +{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7} en {g|Encyclopedia:SkillAwareness}Vigilance{/g}."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Sous le col, là où s’arrête la laque noire, les insignes d’une douzaine de Chapitres ont été gravés dans la céramite. Il reste de la place pour un dernier emblème."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Un Frère d’Épée a confié aux armuriers du Guet le dernier maillon de la chaîne qui le liait à son arme. Ils en ont forgé le fermoir de ce gorgerin. Au terme de sa veille, le maillon rejoindra sa croisade, avec ou sans lui."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Sur la face interne du brassard gauche, un fils de Sanguinius a gravé une plume solitaire. Chacune de ses barbes est un vers de la prière qu’il récita lorsque la Soif le saisit."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "En démontant cette armure pour la consacrer de nouveau, un serf découvrit une confession scellée sous la plaque couleur d’os du gorgerin. La page suivante du registre de l’armurerie a été découpée."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Le journal de bord consigne l’heure à laquelle la dernière cloison a cédé. Dans cette armure, un fils de Dorn a tenu la coursive six heures de plus. L’équipage l’appelle encore la Porte de Dorn."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Les registres d’entretien de cette armure portent les empreintes de neuf mains augmétiques différentes. Toutes appartenaient au même fils de Ferrus Manus."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Trois jours durant, un fils de Corax se tint immobile dans cette armure parmi les statues funéraires d’un monde conquis. Le quatrième jour, le gouverneur xénos vint déposer une gerbe."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Six petites empreintes de mains brillent dans la doublure de cuivre du plastron. Un forgeron de Nocturne les a prises sur les mains des enfants qu’il avait tirés d’un bloc d’habitation en flammes."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Une saga en runes de Fenris court le long du rebord intérieur du gorgerin. Elle s’interrompt au milieu d’un vers. Le dernier de la meute poursuit encore sa Longue Veille."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Sur la face interne du brassard, un précepte du Codex Astartes tient en une seule ligne. Les annotations en marge, de treize mains différentes, couvrent jusqu’au dernier pouce de céramite."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Une bande de cuir de Chogoris double le gorgerin. Un fils du Khan y a tracé le cours d’une rivière, depuis sa source dans les hautes herbes jusqu’au gué où il monta à cheval pour la première fois."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Quand les joints se referment, le monde se tait. Seuls battent deux cœurs. Puis les auto-sens s’éveillent et le porteur perçoit le raclement d’une griffe de l’autre côté d’une cloison."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Les deux canons ont été remplacés maintes fois. Les armuriers ont préservé les mots qu’un frère défunt a gravés sur la carcasse. « Si tu entends mon bolter, suis le son. »"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Les jointures de ce gantelet portent encore l’empreinte des nervures d’une écoutille de vaisseau. De l’autre côté, les hommes entamaient le dernier vers de la Litanie de la Bonne Mort quand l’écoutille commença à s’ouvrir."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Lorsque le serf de l’armurerie leva les sceaux, les canons tournèrent d’eux-mêmes d’une fraction de tour. Le vieillard inclina la tête. « Oui, mon seigneur. Bientôt. »"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Il suffit d’un quart pour purger le space hulk. Sept années durant, les serfs chargés de ce lance-flammes jurèrent entendre gratter dans ses réservoirs vides."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Un armurier a meulé un nom dans la dédicace gravée sur la lame. Sous la balafre subsistent quatre mots d’une autre main. « Il tint son serment. »"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Quand la dernière cloche d’un monde-sanctuaire profané fut jetée à bas, un Techmarine du Guet en recueillit le bronze. Un éclat résonne encore dans la tête de ce marteau."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Les frères qui s’abritèrent derrière ce bouclier gravèrent leurs noms sur sa face interne. Le dernier nom, à l’écart des autres, est celui du frère qui le tenait."
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "Gantelet énergétique Terminator"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "Coup écrasant inflige +25 % de dégâts aux ennemis ayant au moins 60 % d’armure ou le trait Machine. Ce bonus ne s’applique qu’une fois.\nMain secondaire uniquement. Requiert les Honneurs Terminator et une armure Terminator."
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "Bolter Storm Terminator"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Assaut téléporté"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "Une fois par combat, dépensez 1 PA pour vous téléporter sur une case libre et visible à 12 cases maximum. Il doit y avoir assez de place pour toute l’armure."
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "Terminator"
     }
   }
 }

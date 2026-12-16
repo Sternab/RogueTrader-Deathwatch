@@ -41,7 +41,7 @@ namespace DeathwatchMod
                     var go = ResourcesLibrary.TryGetResource<GameObject>(MarineAvatar_Guid, true, true);
                     MarineDollCharacter = go != null ? go.GetComponentInChildren<Character>(true) : null;
                     if (MarineDollCharacter == null) DeathwatchModMain.LogError("[DollRig][ERR] EnsureMarineDoll: marine doll Character not found in " + MarineAvatar_Guid);
-                    else DeathwatchModMain.Log("[DollRig] Loaded marine doll avatar source.");
+                    else { DeathwatchModMain.Log("[DollRig] Loaded marine doll avatar source."); }
                 }
                 catch (Exception e) { DeathwatchModMain.LogError("[DollRig][ERR] EnsureMarineDoll", e); }
             }

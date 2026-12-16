@@ -17,7 +17,7 @@
         "Comment": "",
         "Restrictions": {
           "Property": {
-            "Operation": "BoolAnd",
+            "Operation": "BoolOr",
             "TargetType": "CurrentEntity",
             "TargetEvaluator": null,
             "FailSilentlyIfNoTarget": false,
@@ -41,6 +41,21 @@
                   "Plasma",
                   "Flame"
                 ]
+              },
+              {
+                "$type": "83a8a95dacc24c6f8bb7fdccf7ec43ea, CheckAbilityWeaponBlueprintGetter",
+                "name": "$CheckAbilityWeaponBlueprintGetter$da1c3528ab925a799ae7fa66e69462fe",
+                "Settings": {
+                  "Progression": "AsIs",
+                  "m_CustomProgression": [],
+                  "m_StartLevel": 0,
+                  "m_StepLevel": 0,
+                  "Negate": false,
+                  "Limit": "None",
+                  "Min": 0,
+                  "Max": 0
+                },
+                "m_Weapon": "!bp_fb8185cd6adc567d96d8c005866a2d1a"
               }
             ]
           }

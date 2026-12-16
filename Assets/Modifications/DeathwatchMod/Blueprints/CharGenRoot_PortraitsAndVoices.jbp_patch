@@ -85,6 +85,12 @@
       "Value": "!bp_3ea153cb4f714f1798572e89c7cbd1e9",
       "TargetValue": null,
       "FieldName": "m_Voices"
+    },
+    {
+      "OperationType": 6,
+      "Value": "!bp_0163dbc106ef5dce84f280ee63db6180",
+      "TargetValue": null,
+      "FieldName": "m_Voices"
     }
   ],
   "ComponentsPatches": []

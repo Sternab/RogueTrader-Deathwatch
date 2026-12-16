@@ -24,11 +24,22 @@ namespace DeathwatchMod
     [HarmonyPatch(typeof(HandSlot), nameof(HandSlot.IsItemSupported))]
     internal static class HandSlot_IsItemSupported_Marine2HMelee_Patch
     {
-        [HarmonyPostfix]
+        [HarmonyPostfix, HarmonyPriority(Priority.Last)]
         private static void Postfix(HandSlot __instance, ItemEntity item, ref bool __result)
         {
             try
             {
+                // Never let the normal Marine two-handed exception reopen a suit slot.
+                if (__instance != null && item?.Blueprint != null)
+                {
+                    bool suited = TerminatorUpgrade.Wearing(__instance.Owner as BaseUnitEntity);
+                    if (!TerminatorHands.Fits(__instance, item, suited))
+                    {
+                        __result = false;
+                        return;
+                    }
+                    if (suited) return;
+                }
                 if (__result) return;                                          // base method already allowed it
                 if (__instance == null || __instance.IsPrimaryHand) return;    // OFF hand only (carried one-handed off-hand)
                 // THIS MOD's marine only (not CommonSpaceMarineFact: vanilla Ulfar carries that, and he lacks
@@ -98,6 +109,23 @@ namespace DeathwatchMod
                 if (__result || __instance == null || !__instance.Inverted) return;   // only flip an inverted-restriction BLOCK
                 var bp = __instance.OwnerBlueprint;
                 if (bp == null) return;
+                if (bp is Kingmaker.Blueprints.Items.Shields.BlueprintItemShield)
+                {
+                    var marine = unit as BaseUnitEntity;
+                    if (!MarineShield.Regular(marine) || __instance.All) return;
+                    // Ignore only the game's Astartes exclusion. Every other fact
+                    // in the same blacklist (e.g. xenos armour) must still apply.
+                    bool blockedByRace = false;
+                    foreach (var fact in __instance.Facts)
+                    {
+                        if (fact == null || !unit.Facts.Contains(fact)) continue;
+                        if (fact.AssetGuid != "affa5fdded7e404b910b990f5d344a8c" &&
+                            fact.AssetGuid != "950565a69d144391897cdc0024747755") return;
+                        blockedByRace = true;
+                    }
+                    if (blockedByRace) __result = true;
+                    return;
+                }
                 var w = bp as BlueprintItemWeapon;
                 bool nonSaw2HMelee = w != null && w.IsMelee && w.IsTwoHanded
                     && w.Classification != WeaponClassification.Chainsaw;             // any 2H melee except rock saws

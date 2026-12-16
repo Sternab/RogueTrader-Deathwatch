@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "お前のボルト・メルタ・プラズマ・フレイム兵器の{g|Encyclopedia:RateOfFire}発射速度{/g}が+20%増加する。"
+      "Text": "ボルト・メルタ・プラズマ・フレイム兵器とターミネイター用アサルトキャノンの{g|Encyclopedia:RateOfFire}発射速度{/g}が+20%増加する。"
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "ジンクス"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイターの栄誉"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "歴戦の戦士が監視司令官の前にひざまずき、クルクス・テルミナトゥスを拝受する。再び立ち上がる時、彼は戦術級ドレッドノート・アーマーをまとう資格を得ている。\n\nレベル36以上のアデプトゥス・アスタルテスのみ取得可能。ターミネイター・アーマーと専用武器が解禁される。キャラクターごとに一度だけ、ヘルメット1個、武器6点、ターミネイター・アーマー1着が所持品に加わる。所属戦団が判明している場合、アーマーにはその戦団の紋章があしらわれる。\n\nメインハンドに遠隔武器、オフハンドに近接武器を装備する。"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "クルクス・テルミナトゥス"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "この十字章の中心には、皇帝陛下御自身の甲冑のかけらが納められているという。命を奪うはずの一撃がそれていくのを肌で感じた者で、この伝承を疑う者はほとんどいない。\n\nターミネイター・アーマーの装備中、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "死の監視のターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ブラックテンプラーのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ブラッド・エンジェルスのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ダークエンジェルのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "インペリアルフィストのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "アイアンハンドのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "レイヴンガードのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "サラマンダーのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "スペースウルフのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ウルトラマリーンのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ホワイトスカーのターミネイター・アーマー"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」が必要。アーマー80%、ディフレクション8、腕力+20を得る。クルクス・テルミナトゥスの加護により、ダメージを受けるたびに33%の確率でそのダメージをすべて無効化する。戦闘ごとに一度、テレポート強襲を使用できる。どちらの武器セットにもターミネイター専用の武装のみ装備できる。"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用ストームボルター"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "ボルター射撃規律により、連射時の実効射撃技術が+10される。反動は20。\nメインハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用パワーフィスト"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "粉砕の一撃は装甲が60%以上の敵、または機械の特性を持つ敵に対し、ダメージが+25%される。効果は重複しない。\nオフハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用アサルトキャノン"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "装甲破砕により、同じ敵に一度の連射で連続命中するたびに、無視する装甲値が5ずつ増加する（最大25）。\nメインハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用ヘヴィフレイマー"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "浄化の炎は強度15の炎上を付与する。各攻撃の消費は1 APと2 AP。装弾数は10。\nメインハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用パワーソード"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "名匠の逸品により受け流し率が+25%される。薙ぎ払いの消費は1 AP。\nオフハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用サンダーハンマー"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "雷鳴の衝撃により、範囲攻撃が命中した敵は1ラウンドよろめく。さらに各敵は20%の確率で1ラウンド転倒する。\nオフハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター用ストームシールド"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "オフハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。ブロック率35%を得る。"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "ターミネイター・ヘルメット"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "「ターミネイターの栄誉」とターミネイター・アーマーが必要。\n自動感覚装置により{g|Encyclopedia:WarhammerArmourGlossary}アーマー{/g}+{uip|Armour|e74e3edc09334be28291774d5e6fd7b7}、{g|Encyclopedia:SkillAwareness}認識力{/g}+{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7}を得る。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "襟の下、黒い塗装が途切れるところに、十二の戦団の紋章がセラマイトに刻まれている。あと一つ分の余白がある。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "ある剣の兄弟が、武器をつなぐ鎖の最後の一環を死の監視の甲冑師たちに託した。彼らはそれを鍛え、この喉当ての留め具にした。務めを終える日、その一環は聖戦の軍勢のもとへ帰る。持ち主が共に帰れようと、帰れまいと。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "左の腕甲の内側に、サングィニウスの息子が一枚の羽根を彫り込んだ。羽枝の一本一本が、〈渇き〉に襲われた時に唱えた祈りの一節になっている。"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "再び聖別するためにこの甲冑を分解した従僕が、骨色の喉当ての下から封を施された告解状を見つけた。武器庫の台帳は、その次の頁が切り取られている。"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "航海日誌には最後の隔壁が破られた時刻が記されている。この甲冑をまとったドルンの息子は、そこからさらに六時間、通路を守り抜いた。乗組員たちは今もそこを「ドルンの門」と呼ぶ。"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "この甲冑の整備記録には、九つの異なる義手の跡が残る。九つとも、フェルス・マヌスの息子ただ一人のものだった。"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "征服された惑星の墓所で、コラックスの息子はこの甲冑をまとい、石像に交じって三日間微動だにしなかった。四日目、異種族の総督が花輪を捧げに来た。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "胸甲の裏を覆う銅板に、六つの小さな手形が輝いている。ノクターンの鍛冶師が、燃え盛る居住棟から抱きかかえて救い出した子供たちの手を押し当てて取ったものだ。"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "フェンリスのルーンで綴られた英雄譚が、喉当ての内縁をぐるりと巡る。詩は一節の途中でふと途切れている。群れの最後の一人は、今なお長き監視の任にある。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "腕甲の内側に刻まれた『コデックス・アスタルテス』の戒めはわずか一行。セラマイトの余白は、十三人がそれぞれの筆跡で書き添えた注釈でびっしりと埋まっている。"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "喉当ての裏にはチョゴリスの革が一筋張ってある。大ハーンの息子が、そこに一本の川の流れを描いた。背の高い草に隠れた水源から、初めて馬にまたがった浅瀬まで。"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "密閉されると、二つの心臓の鼓動を残して世界から音が消える。やがて自動感覚装置が目覚め、隔壁の向こうで爪がこすれる音を拾う。"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "二本の銃身は幾度も交換された。だが、戦死した兄弟が銃本体に刻んだ言葉を、武器職人たちはそのまま残した。「我がボルターの音が聞こえたら、音を頼りに来い」"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "拳の節には今も、宇宙艦の内扉の凹凸がくっきりと残る。扉の向こうの男たちが「善き死の連祷」の最後の一節に差しかかった時、扉が開き始めた。"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "武器庫の老従僕が封印を解くと、銃身がひとりでにわずかに回った。老人は頭を垂れた。「はい、我が主。もう間もなくでございます」"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "漂流宇宙船塊の浄化は一度の当直の間に終わった。その後七年もの間、この火炎放射器を手入れする従僕たちは、空の燃料タンクの中から何かが引っかく音がすると言い張った。"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "刀身の献辞から、武器職人が一人の名を削り落としている。その傷の下には、別の筆跡で一言だけ残されている。「彼は誓いを守った」"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "冒涜された聖廟惑星で最後の鐘が引き倒された時、死の監視のテックマリーンがその青銅を拾い集めた。今もその一片が、この槌の頭の中で鳴り響く。"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "この盾に守られた兄弟たちは、盾の裏に自らの名を刻んだ。ほかの名から少し離れた最後の一つは、盾を掲げていた者の名だ。"
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "ターミネイター用パワーフィスト"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "粉砕の一撃は装甲が60%以上の敵、または機械の特性を持つ敵に対し、ダメージが+25%される。効果は重複しない。\nオフハンド専用。「ターミネイターの栄誉」とターミネイター・アーマーが必要。"
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "ターミネイター用ストームボルター"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "テレポート強襲"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "戦闘ごとに一度、1 APを消費して、12マス以内の視界に入る空きマスにテレポートする。移動先にはアーマー全体が収まる空間が必要。"
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "ターミネイター"
     }
   }
 }

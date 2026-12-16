@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "你的爆矢、热熔、等离子与火焰武器的{g|Encyclopedia:RateOfFire}射速{/g}提升+20%。"
+      "Text": "你的爆矢、热熔、等离子与火焰武器以及终结者突击炮的{g|Encyclopedia:RateOfFire}射速{/g}提升+20%。"
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "运势消涨"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者荣誉"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "老兵在守望指挥官面前单膝跪地，接受终结者十字勋章。待他起身，便有资格披挂战术无畏战甲。\n\n仅限等级达到36级的阿斯塔特修会成员选取。解锁终结者战甲及专用武器。每名角色仅可获得一次配发的装备，包括一顶头盔、六件武器和一套终结者战甲，均直接放入物品栏。若已知穿戴者所属的战团，战甲上便会饰有该战团的纹章。\n\n主手装备远程武器，副手装备近战武器。"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者十字勋章"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "相传，十字勋章的核心封存着一片帝皇亲身穿戴过的战甲。凡是亲历过致命一击擦身而过的人，鲜有愿意质疑这则传说的。\n\n穿戴终结者战甲时，每当穿戴者即将受到伤害，均有33%的概率完全抵消此次伤害。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "死亡守望终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "黑色圣堂终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "圣血天使终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "暗黑天使终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "帝皇之拳终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "钢铁之手终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "渡鸦守卫终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "火蜥蜴终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "太空野狼终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "极限战士终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "白疤终结者战甲"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉。提供80%护甲、8点偏转和+20力量。每当穿戴者即将受到伤害时，终结者十字勋章有33%的概率完全抵消此次伤害。每场战斗可使用一次传送突袭。两套武器栏均只能装备终结者专用武器。"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者风暴爆矢枪"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "爆矢纪律使连射时的有效射击技能+10。后坐力为20。\n仅限主手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者能量拳"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "粉碎猛击对护甲至少为60%或具有机械特性的敌人造成的伤害+25%。此加成不会叠加。\n仅限副手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者突击炮"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "撕裂使同一轮连射中对同一敌人的每次连续命中额外无视5点护甲，最多无视25点。\n仅限主手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者重型火焰喷射器"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "净化烈焰施加强度为15的燃烧。两种攻击分别消耗1点和2点行动点。弹匣容量为10。\n仅限主手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者能量剑"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "精工锻造使招架概率+25%。横扫消耗1点行动点。\n仅限副手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者雷霆锤"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "雷霆冲击使范围攻击命中的敌人踉跄1轮。每个被命中的敌人还有20%的概率倒地1轮。\n仅限副手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者风暴盾"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "仅限副手。需要终结者荣誉及终结者战甲。提供35%的格挡概率。"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "终结者头盔"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "需要终结者荣誉及终结者战甲。\n自动感官系统提供+{uip|Armour|e74e3edc09334be28291774d5e6fd7b7}{g|Encyclopedia:WarhammerArmourGlossary}护甲{/g}和+{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7}{g|Encyclopedia:SkillAwareness}警觉{/g}。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "领口下方，黑漆尽处，陶钢上刻着十二个战团的徽记。还留有一个空位。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一名持剑兄弟将武器锁链的最后一环交给了守望军械师。他们用它锻成了这副护颈的搭扣。待他守望期满，这一环便会回到远征军中，无论他本人能否归来。"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一位圣吉列斯之子在左臂护甲内侧刻下了一根羽毛。每一缕羽枝都是他在血渴袭来时诵念的一行祷词。"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一名仆役拆解这套战甲，准备重新祝圣时，在骨白色的护颈甲片下发现了一封密封的忏悔书。军械库账簿的下一页已被人裁去。"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "航行日志记载了最后一道舱壁失守的时刻。此后，一位多恩之子身披这套战甲，又在通道里坚守了六个小时。水手们至今仍称那里为“多恩之门”。"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "这套战甲的维护记录上留有九只不同机械义手的印记。九只手的主人都是同一位费鲁斯·马努斯之子。"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "在一颗沦陷的星球上，一位科拉克斯之子身披这套战甲，在墓园的雕像间纹丝不动地站了三天。第四天，异形总督前来献花。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "胸甲的铜衬上，六个小小的手印熠熠生辉。一位来自诺克坦的铁匠曾从燃烧的居住区里抱出几个孩子，随后拓下了他们的掌印。"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一首用芬里斯符文刻就的英雄长诗沿着护颈内缘蜿蜒而行，写到半句便戛然而止。狼群的最后一员仍在履行他的漫长守望。"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "护臂内侧刻着《阿斯塔特圣典》中的一条训诫，仅占一行。出自十三人之手的旁注写满了余下的每一寸陶钢。"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "护颈内衬着一条来自巧格里斯的兽皮。一位可汗之子在上面描出了一条河的走向，从长草间的源头，一直画到他初次跨上马背的浅滩。"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "密封装置闭合，万籁俱寂，只余两颗心脏跳动的声音。随后，自动感官系统苏醒了。穿戴者听见舱壁另一侧传来利爪刮擦的轻响。"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "两根枪管都已更换过许多次。军械师们却始终保留着一位逝去的战斗兄弟刻在枪身上的字迹。“若你听见我的爆矢枪声，就循声而来。”"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "拳甲的指节上至今还留着一艘虚空舰内舱门的棱纹。舱门另一侧的人们刚念到《善终祷文》的最后一句，门就开始缓缓开启了。"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "军械库的老仆揭开封印时，炮管自行转了小半圈。老人低下了头。“是的，大人。就快了。”"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "只用了一班岗的工夫，那艘太空废船便被净化了。此后七年里，负责保养这件武器的仆役们都发誓，他们听见空荡荡的燃料罐里传出抓挠声。"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一名军械师磨去了剑身铭文中的一个名字。磨痕下方还有另一人留下的四个字。“誓言已践。”"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "一个圣地世界惨遭亵渎。最后一口大钟被推倒时，一名守望技术军士收回了铸钟的青铜。如今，仍有一小片青铜在这柄锤的锤头里鸣响。"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "曾在这面盾牌后避难的兄弟们在盾牌内侧刻下了自己的名字。最后一个名字与其余的隔着一段距离。那是持盾人的名字。"
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "终结者能量拳"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "粉碎猛击对护甲至少为60%或具有机械特性的敌人造成的伤害+25%。此加成不会叠加。\n仅限副手。需要终结者荣誉及终结者战甲。"
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "终结者风暴爆矢枪"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "传送突袭"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "每场战斗限用一次。消耗1点行动点，传送至12格内视野中的空格。落点必须有足够空间容纳整套装甲。"
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "终结者"
     }
   }
 }

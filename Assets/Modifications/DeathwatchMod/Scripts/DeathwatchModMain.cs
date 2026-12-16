@@ -119,7 +119,13 @@ namespace DeathwatchMod
             Modification = modification;
             Log("[Init] Enter point reached; bootstrapping Harmony.");
             RegisterVoiceBankPath(modification);
-            var harmony = new Harmony(modification.Manifest.UniqueName);
+            try { ReserveSuitChanges.Register(); }
+            catch (Exception e) { LogError("[Terminator] Could not monitor reserve armour changes", e); }
+            try { TerminatorRelics.Register(); }
+            catch (Exception e) { LogError("[Terminator] Could not register weapon effects", e); }
+            try { TeleportSignals.Register(); }
+            catch (Exception e) { LogError("[Terminator] Could not register teleport effects", e); }
+            var harmony = new Harmony(modification.Manifest.UniqueName); // own patches only
             try
             {
                 harmony.PatchAll(Assembly.GetExecutingAssembly());
@@ -136,8 +142,8 @@ namespace DeathwatchMod
             }
         }
 
-        // Register the mod's Audio folder as a Wwise bank base path so the two DW voice banks (DX_Ask_DWMarine
-        // / DX_Ask_DWApothecary, named by the voice blueprints' SoundBanks[]) resolve from the mod instead of
+        // Register the mod's Audio folder as a Wwise bank base path so the DW voice banks (DX_Ask_DWMarine
+        // / DX_Ask_DWApothecary / DX_Ask_DWTerminator, named by the voice blueprints' SoundBanks[]) resolve from the mod instead of
         // the game's StreamingAssets. AkSoundEngine.AddBasePath is public (AK.Wwise.Unity.API, referenced) and
         // purely ADDITIVE -- base paths are never cleared (only AudioFilePackagesSettings adds one), and the Ak
         // engine is already initialized before the mod enter point runs, so calling once HERE persists through

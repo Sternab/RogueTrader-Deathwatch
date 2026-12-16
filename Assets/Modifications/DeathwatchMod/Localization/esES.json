@@ -1,4 +1,4 @@
-﻿{
+{
   "strings": {
     "DW.Chargen.MarineTileName": {
       "Offset": 0,
@@ -398,7 +398,7 @@
     },
     "2d6a152c-5b69-4320-88c1-4b9333fba2aa": {
       "Offset": 0,
-      "Text": "La {g|Encyclopedia:RateOfFire}cadencia de disparo{/g} de tus armas bólter, de fusión, de plasma y de fuego aumenta en un +20 %."
+      "Text": "La {g|Encyclopedia:RateOfFire}cadencia de disparo{/g} de tus armas bólter, de fusión, de plasma y de fuego y del cañón de asalto de exterminador aumenta en un +20 %."
     },
     "6b97b316-fb4b-4bbf-857b-5939227b0816": {
       "Offset": 0,
@@ -967,6 +967,274 @@
     "fe4a59d5-c26b-4a22-97e4-a2f46d919f06": {
       "Offset": 0,
       "Text": "Azar"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Honores de Exterminador"
+    },
+    "dw-terminator-DW_TerminatorHonours-m_Description": {
+      "Offset": 0,
+      "Text": "Un veterano se arrodilla ante el comandante de la Vigilia para recibir la Crux Terminatus. Cuando se alza, se ha ganado el derecho a vestir la armadura táctica Dreadnought.\n\nSolo para miembros del Adeptus Astartes de nivel 36 o superior. Desbloquea las armas y armaduras de exterminador. Una vez por personaje, se añaden al inventario un casco, seis armas y una armadura de exterminador. Si se conoce el Capítulo del portador, la armadura luce su heráldica.\n\nEquipa un arma a distancia en la mano principal y un arma cuerpo a cuerpo en la mano torpe."
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Crux Terminatus"
+    },
+    "dw-terminator-DW_TerminatorCruxProtection-m_Description": {
+      "Offset": 0,
+      "Text": "Dicen que en el corazón de la Crux se guarda una esquirla de la mismísima armadura del Emperador. Pocos de los que han sentido desviarse un golpe mortal se atreven a poner en duda la historia.\n\nMientras lleve puesta la armadura de exterminador, el portador tiene un 33 % de probabilidades de anular por completo el daño cada vez que vaya a sufrirlo."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Vigías de la Muerte"
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Templarios Negros"
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Ángeles Sangrientos"
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Ángeles Oscuros"
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Puños Imperiales"
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de las Manos de Hierro"
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de la Guardia del Cuervo"
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Salamandras"
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Lobos Espaciales"
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Ultramarines"
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Armadura de exterminador de los Cicatrices Blancas"
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador. Otorga un 80 % de armadura, 8 de desvío y +20 a Fuerza. Cada vez que el portador vaya a sufrir daño, la Crux Terminatus le da un 33 % de probabilidades de anularlo por completo. Otorga Asalto por teletransporte una vez por combate. Ambos conjuntos de armas solo admiten equipo de Exterminador."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Bólter tormenta de exterminador"
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Disciplina bólter otorga +10 a la Habilidad de proyectiles efectiva durante las ráfagas. El retroceso es de 20.\nSolo para la mano principal. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Puño de energía de exterminador"
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_Description": {
+      "Offset": 0,
+      "Text": "Golpe aplastante inflige +25 % de daño a enemigos con al menos un 60 % de armadura o con el rasgo Máquina. La bonificación solo se aplica una vez.\nSolo para la mano torpe. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Cañón de asalto de exterminador"
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_Description": {
+      "Offset": 0,
+      "Text": "Desgarramiento ignora 5 puntos más de armadura por cada impacto consecutivo de la misma ráfaga contra el mismo enemigo, hasta un máximo de 25.\nSolo para la mano principal. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Lanzallamas pesado de exterminador"
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_Description": {
+      "Offset": 0,
+      "Text": "Llama purificadora inflige Quemadura de potencia 15. Los ataques cuestan 1 PA y 2 PA. El cargador tiene capacidad para 10 disparos.\nSolo para la mano principal. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Espada de energía de exterminador"
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_Description": {
+      "Offset": 0,
+      "Text": "Obra maestra otorga +25 % de probabilidad de parada. El barrido cuesta 1 PA.\nSolo para la mano torpe. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Martillo de trueno de exterminador"
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_Description": {
+      "Offset": 0,
+      "Text": "Impacto atronador hace tambalearse durante 1 asalto a los enemigos alcanzados por el ataque de área. Cada uno tiene un 20 % de probabilidad de caer derribado durante 1 asalto.\nSolo para la mano torpe. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Escudo tormenta de exterminador"
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_Description": {
+      "Offset": 0,
+      "Text": "Solo para la mano torpe. Requiere Honores de Exterminador y una armadura de exterminador. Otorga un 35 % de probabilidades de bloqueo."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Casco de exterminador"
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_Description": {
+      "Offset": 0,
+      "Text": "Requiere Honores de Exterminador y una armadura de exterminador.\nLos autosentidos otorgan +{uip|Armour|e74e3edc09334be28291774d5e6fd7b7} de {g|Encyclopedia:WarhammerArmourGlossary}armadura{/g} y +{uip|Awareness|e74e3edc09334be28291774d5e6fd7b7} a {g|Encyclopedia:SkillAwareness}Atención{/g}."
+    },
+    "dw-terminator-DW_TerminatorArmour_Deathwatch-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bajo el cuello, allí donde acaba la laca negra, hay insignias de doce Capítulos grabadas en la ceramita. Queda sitio para una más."
+    },
+    "dw-terminator-DW_TerminatorArmour_BlackTemplars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Un Hermano de la Espada entregó a los armeros de la Vigilia el último eslabón de la cadena de su espada. Con él forjaron el broche de esta gola. Cuando termine su vigilia, el eslabón volverá a su cruzada, con él o sin él."
+    },
+    "dw-terminator-DW_TerminatorArmour_BloodAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "En el interior del brazal izquierdo, un hijo de Sanguinius ha grabado una única pluma. Cada barba es un verso de la plegaria que recitó cuando lo asaltó la Sed."
+    },
+    "dw-terminator-DW_TerminatorArmour_DarkAngels-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Al desmontar la armadura para volver a consagrarla, un siervo descubrió una confesión sellada bajo la placa de color hueso de la gola. Alguien ha recortado la página siguiente del registro de la armería."
+    },
+    "dw-terminator-DW_TerminatorArmour_ImperialFists-m_FlavorText": {
+      "Offset": 0,
+      "Text": "El diario de a bordo consigna la hora a la que cedió el último mamparo. Un hijo de Dorn defendió el pasillo con esta armadura durante seis horas más. La tripulación aún lo llama la Puerta de Dorn."
+    },
+    "dw-terminator-DW_TerminatorArmour_IronHands-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Los registros de mantenimiento de esta armadura llevan la impronta de nueve manos biónicas distintas. Las nueve pertenecieron al mismo hijo de Ferrus Manus."
+    },
+    "dw-terminator-DW_TerminatorArmour_RavenGuard-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Durante tres días, un hijo de Corax permaneció inmóvil con esta armadura entre las estatuas funerarias de un mundo conquistado. Al cuarto, el gobernador xenos acudió a depositar una corona de flores."
+    },
+    "dw-terminator-DW_TerminatorArmour_Salamanders-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Seis pequeñas huellas de manos brillan en el revestimiento de cobre de la coraza. Un herrero de Nocturne se las tomó a los niños que sacó en brazos de un bloque de viviendas en llamas."
+    },
+    "dw-terminator-DW_TerminatorArmour_SpaceWolves-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Una saga escrita en runas de Fenris recorre el borde interior de la gola. Se interrumpe a mitad de un verso. El último de la manada aún cumple su Larga Vigilia."
+    },
+    "dw-terminator-DW_TerminatorArmour_Ultramarines-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Un precepto del Codex Astartes ocupa un solo renglón en el interior del brazal. Las anotaciones al margen, de trece manos distintas, cubren hasta el último resquicio de ceramita."
+    },
+    "dw-terminator-DW_TerminatorArmour_WhiteScars-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Una tira de cuero de Chogoris forra la gola. En ella, un hijo del Khan ha trazado el curso de un río, desde su nacimiento entre las altas hierbas hasta el vado donde montó a caballo por primera vez."
+    },
+    "dw-terminator-DW_TerminatorHelmet-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Al cerrarse los sellos, el mundo enmudece. Solo se oye el latido de dos corazones. Entonces despiertan los autosentidos y el portador oye el roce de una garra al otro lado de un mamparo."
+    },
+    "dw-terminator-DW_TerminatorStormBolter_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Ambos cañones se han sustituido muchas veces. Los armeros han respetado las palabras que un hermano caído grabó en la carcasa. «Si oyes mi bólter, sigue el sonido»."
+    },
+    "dw-terminator-DW_TerminatorPowerFist_Prototype-m_FlavorText": {
+      "Offset": 0,
+      "Text": "En los nudillos de este guantelete aún se distinguen las estrías de la escotilla interior de una nave. Los hombres del otro lado habían llegado al último verso de la Letanía de la Buena Muerte cuando la escotilla empezó a abrirse."
+    },
+    "dw-terminator-DW_TerminatorAssaultCannon-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Cuando el siervo de la armería levantó los sellos, los cañones giraron una fracción de vuelta por sí solos. El anciano inclinó la cabeza. «Sí, mi señor. Pronto»."
+    },
+    "dw-terminator-DW_TerminatorHeavyFlamer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Bastó una guardia para purgar el pecio espacial. Durante siete años, los siervos que cuidaban de este lanzallamas juraron oír arañazos dentro de los depósitos de combustible vacíos."
+    },
+    "dw-terminator-DW_TerminatorPowerSword-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Un armero ha limado un nombre de la dedicatoria de la hoja. Bajo la cicatriz quedan cuatro palabras de otra mano. «Él cumplió su juramento»."
+    },
+    "dw-terminator-DW_TerminatorThunderHammer-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Cuando derribaron la última campana de un mundo santuario profanado, un tecnomarine de la Vigilia rescató el bronce. Un fragmento todavía resuena en la cabeza de este martillo."
+    },
+    "dw-terminator-DW_TerminatorStormShield-m_FlavorText": {
+      "Offset": 0,
+      "Text": "Los hermanos que se refugiaron tras este escudo grabaron sus nombres en la cara interna. El último nombre, apartado de los demás, pertenece a quien lo sostuvo."
+    },
+    "dw-term-prototype-fist-name": {
+      "Offset": 0,
+      "Text": "Puño de energía de exterminador"
+    },
+    "dw-term-prototype-fist-desc": {
+      "Offset": 0,
+      "Text": "Golpe aplastante inflige +25 % de daño a enemigos con al menos un 60 % de armadura o con el rasgo Máquina. La bonificación solo se aplica una vez.\nSolo para la mano torpe. Requiere Honores de Exterminador y una armadura de exterminador."
+    },
+    "dw-term-prototype-storm-name": {
+      "Offset": 0,
+      "Text": "Bólter tormenta de exterminador"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_DisplayName": {
+      "Offset": 0,
+      "Text": "Asalto por teletransporte"
+    },
+    "dw-terminator-DW_TerminatorTeleportStrike-m_Description": {
+      "Offset": 0,
+      "Text": "Una vez por combate, gasta 1 PA para teletransportarte a una casilla vacía y visible a un máximo de 12 casillas. Debe haber espacio para toda la armadura."
+    },
+    "de2536e6-f093-5484-98da-a4e50fc7df61": {
+      "Offset": 0,
+      "Text": "Exterminador"
     }
   }
 }

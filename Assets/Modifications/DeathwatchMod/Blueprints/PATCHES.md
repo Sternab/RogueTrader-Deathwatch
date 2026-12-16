@@ -8,7 +8,7 @@ fully *replaces* one of these blueprints suppresses our edits to it.
 
 | Patch file | Target (name → guid) | What it does |
 |---|---|---|
-| `CharGenRoot_PortraitsAndVoices` | CharGenRoot → `92f5ea9d9306402588dc8418d4a794aa` | Appends the 11 DW portraits to `m_Portraits` and 3 voices (DW Space Marine, DW Apothecary, Ulfar) to `m_Voices`. |
+| `CharGenRoot_PortraitsAndVoices` | CharGenRoot → `92f5ea9d9306402588dc8418d4a794aa` | Appends the 11 DW portraits to `m_Portraits` and four voices (DW Space Marine, DW Apothecary, Ulfar, Terminator) to `m_Voices`. |
 | `ChargenPsyker_Selection` | SanctionedPsyker_Seelction [sic, Owlcat's typo] → `912495ad4ffc4c4da72819d2602f7976` | Sets the psyker chargen selection's prerequisite `Composition` to **Or** (`1`) and appends a `PrerequisiteFact` for the DW Librarian, so the Librarian qualifies for psyker picks and vanilla humans still do. |
 | `MeatDump_WakeUp_Cue_2` | Ch3 Commorragh wake-up cue → `d7c178f942e64faebc7518eb79f7823f` | Replaces the cue's ZanniPistol give with a `Conditional`: an Astartes main character is given+equipped an Astartes Bolt Pistol + Combat Knife (prevents a weaponless forced fight); humans get the vanilla ZanniPistol unchanged. |
 | `SpaceMarineImmunity_Rename` | SpaceMarineImmunity_Feature → `e4ca8c3dfa934776a624dfd5e7726374` | Sets `m_DisplayName`/`m_Description` loc keys so the otherwise-blank feature renders as "Adeptus Astartes Resilience" in the chargen features grid. |
