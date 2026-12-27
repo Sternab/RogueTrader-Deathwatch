@@ -25,6 +25,12 @@ in the base campaign.
 - On older engines, includes a destroyed-cover navigation workaround. It automatically steps aside
   when the engine provides the native destruction/graph-refresh fixes, as in game version 1.7.
 
+## Version 1.2.1 - Terminator movement
+
+Marines in Terminator armour now keep pace with the party during exploration. They walk
+on short moves, build up speed on longer routes and slow down as they reach their destination.
+Combat movement and Charge retain their existing speeds.
+
 ## Version 1.2.0 - Terminator Honours
 
 From level 36, eligible Adeptus Astartes can spend a common talent slot on **Terminator Honours**.

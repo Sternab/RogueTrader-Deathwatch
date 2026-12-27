@@ -24,6 +24,13 @@ Charge uses a temporary 2×2 footprint for path and target checks before combat.
 exploration keeps its one-tile blocker. The animation selector checks the active ability
 as well as the movement agent because the game can pick a clip before it sets the charge flag.
 
+Rogue Trader uses the locomotion layer's speed for navigation as well as animation.
+The Terminator has separate exploration and combat layers. In exploration, a short walk
+uses 2 m/s, an ordinary run reaches 7 m/s and a sprint reaches 9 m/s. The run and sprint
+ease in and brake over the final three metres of path. Playback follows the movement
+agent's speed through turns. Keep the exploration wrapper separate from the combat
+wrapper because Charge tests the identity of that wrapper.
+
 ## "Isn't the chapter pauldron just a fake shoulder pad rendered over the real one?"
 
 No, and this was verified against the decompiled engine, not vibes. Rogue Trader's character system

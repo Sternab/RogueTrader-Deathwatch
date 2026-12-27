@@ -3,6 +3,7 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Collections.Generic;
+using Code.Visual.Animation;
 using HarmonyLib;
 using UnityEngine;
 using Kingmaker.Blueprints;
@@ -22,14 +23,15 @@ using Kingmaker.Visual.Particles.Blueprints;
 namespace DeathwatchMod
 {
     // Only created for the Terminator rig. RT uses Run for an ordinary click in
-    // exploration. Its speed fields also drive navigation, so leave those intact
-    // and adjust the current playable after RT resets its speed each update.
+    // exploration. The layer sets navigation speed. Match the active playable
+    // to the resulting motion after RT resets its speed each update.
     internal sealed class TerminatorLocomotion : WarhammerUnitAnimationActionLocoMotion
     {
         internal AnimationClipWrapper Step, Advance, Rush;
         public override IEnumerable<AnimationClipWrapper> ClipWrappers => base.ClipWrappers.Concat(new[]{Rush}).Where(x=>x!=null);
         public override void OnUpdate(UnitAnimationActionHandle handle,float deltaTime)
         {
+            float previousSpeed=handle.Manager.NewSpeed;
             base.OnUpdate(handle,deltaTime);
             var playback=handle.ActiveAnimation;
             if(playback==null || handle.Manager.NewSpeed<=0f)return;
@@ -46,10 +48,27 @@ namespace DeathwatchMod
             }
             if(clip==Step.AnimationClip)strideSpeed=1.88f;
             else if(clip==NonCombatWalk.Walking.AnimationClip)strideSpeed=2.42f;
-            else if(clip==Advance.AnimationClip || clip==NonCombatWalk.Sprint.AnimationClip)strideSpeed=4.32f;
+            else if(clip==Advance.AnimationClip)strideSpeed=4.32f;
             else return;
-            float speed=handle.Unit?.Data?.Movable?.CurrentSpeedMps ?? handle.Manager.NewSpeed;
-            if(speed>.01f)playback.SetSpeed(Mathf.Clamp(speed/strideSpeed,.45f,1.65f));
+            float maxRate=1.65f;
+            var agent=handle.Unit?.AgentASP;
+            bool exploring=!handle.Manager.IsInCombat && agent?.Path!=null && !agent.IsCharging;
+            if(exploring && clip==Advance.AnimationClip)
+            {
+                // RT's companions have separate acceleration and braking clips.
+                // Ease our continuous stride on the individual actor instead.
+                float cruise=handle.Manager.WalkSpeedType==WalkSpeedType.Sprint
+                    ? NonCombatWalk.SprintSpeed : NonCombatWalk.RunSpeed;
+                float walk=NonCombatWalk.WalkingSpeed;
+                float accelerating=Mathf.MoveTowards(Mathf.Max(walk,previousSpeed),cruise,16f*deltaTime);
+                float braking=Mathf.Lerp(walk,cruise,agent.RemainingDistance/3f);
+                handle.Manager.NewSpeed=Mathf.Min(accelerating,braking);
+                maxRate=NonCombatWalk.SprintSpeed/strideSpeed;
+            }
+            // The agent can slow for corners even with the same run command.
+            float speed=exploring && agent.Speed>.01f ? agent.Speed
+                : handle.Unit?.Data?.Movable?.CurrentSpeedMps ?? handle.Manager.NewSpeed;
+            if(speed>.01f)playback.SetSpeed(Mathf.Clamp(speed/strideSpeed,.45f,maxRate));
         }
     }
 
@@ -149,18 +168,21 @@ namespace DeathwatchMod
             a.AvatarMasks=new List<AvatarMask>();a.UseEmptyAvatarMask=true;a.TransitionIn=.12f;a.TransitionOut=.15f;
             return a;
         }
-        static WarhammerUnitAnimationActionLocoMotion.WalkingStyleLayer Walk(AnimationClipWrapper walk,AnimationClipWrapper run) => new WarhammerUnitAnimationActionLocoMotion.WalkingStyleLayer{Walking=walk,WalkingSpeed=1.5f,Run=run,RunSpeed=3f,Sprint=run,SprintSpeed=4.5f,Crouch=walk,CrouchSpeed=1.2f};
+        static WarhammerUnitAnimationActionLocoMotion.WalkingStyleLayer CombatGait(AnimationClipWrapper walk,AnimationClipWrapper run) => new WarhammerUnitAnimationActionLocoMotion.WalkingStyleLayer{Walking=walk,WalkingSpeed=1.5f,Run=run,RunSpeed=3f,Sprint=run,SprintSpeed=4.5f,Crouch=walk,CrouchSpeed=1.2f};
         static AnimationSet BuildAnimations()
         {
             var s=ScriptableObject.CreateInstance<AnimationSet>();s.name="DW_Terminator_NativeAnimations";
-            var idle=Wrap("default_idle");var combat=Wrap("hostile_idle");var walk=Wrap("default_move_F");var charge=Wrap("default_charge_F");var combatWalk=Wrap("default_combat_F");
+            var idle=Wrap("default_idle");var combat=Wrap("hostile_idle");var charge=Wrap("default_charge_F");
             var loco=Action<TerminatorLocomotion>();
             loco.Step=Wrap("dw_step"); loco.Advance=Wrap("dw_advance"); loco.Rush=charge;
             loco.NonCombatIdle=idle;
-            // The shorter upright step fits ordinary exploration. The longer
-            // forward stride suits sprinting. Keep charges on the combat layer.
-            loco.NonCombatWalk=Walk(combatWalk,combatWalk);
-            loco.NonCombatWalk.Sprint=walk;
+            // Match the party's long-distance pace. Start the longer stride
+            // with both boots down and keep its wrapper separate from Charge.
+            var walk=Wrap("default_combat_F");
+            var run=Wrap("dw_advance");
+            loco.NonCombatWalk=new WarhammerUnitAnimationActionLocoMotion.WalkingStyleLayer{
+                Walking=walk,WalkingSpeed=2f,Crouch=walk,CrouchSpeed=2f,
+                Run=run,RunSpeed=7f,Sprint=run,SprintSpeed=9f};
             loco.CombatIdle=new List<WarhammerUnitAnimationActionLocoMotion.WeaponStyleIdleLayer>();
             loco.CombatWalk=new List<WarhammerUnitAnimationActionLocoMotion.WeaponStyleWalkingLayer>();
             foreach(WeaponAnimationStyle st in Enum.GetValues(typeof(WeaponAnimationStyle)))
@@ -170,7 +192,7 @@ namespace DeathwatchMod
                 // The second composition must be phase-identical on mixed loadouts.
                 foreach (var off in new[]{false,true})
                     loco.CombatWalk.Add(new WarhammerUnitAnimationActionLocoMotion.WeaponStyleWalkingLayer{
-                        Style=st,IsOffHand=off,WalkingStyleLayer=Walk(loco.Step,loco.Advance)});
+                        Style=st,IsOffHand=off,WalkingStyleLayer=CombatGait(loco.Step,loco.Advance)});
             }
             s.AddAction(loco);s.StartupAction=loco;
             foreach(bool main in new[]{true,false})
